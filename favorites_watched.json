@@ -1,6 +1,668 @@
 {
   "movies": [
     {
+      "id": "tmdb1233575",
+      "imdb": "tt30988739",
+      "title": "Black Bag",
+      "year": "2025",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt30988739/img",
+      "imdbRating": 6.7,
+      "rt": 0,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Romance"
+      ],
+      "directors": [
+        "Steven Soderbergh"
+      ],
+      "cast": [
+        "Michael Fassbender",
+        "Gustaf Skarsgård",
+        "Cate Blanchett"
+      ],
+      "writers": [
+        "David Koepp"
+      ],
+      "overview": "When intelligence agent Kathryn Woodhouse is suspected of betraying the nation, her husband - also a legendary agent - faces the ultimate test of whether to be loyal to his marriage, or his country.",
+      "status": "watched",
+      "watchedAt": "17/07/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "👎",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "Beğenmedik, yarıda bıraktık.",
+          "watchedBy": "ss",
+          "date": "17/07/26",
+          "kaynak": "Sky JANUS 2026-07-17_ChatGPT_Film_JANUS",
+          "tepki": "👎"
+        }
+      ],
+      "cineselectRating": 166
+    },
+    {
+      "id": "tmdb1283515",
+      "imdb": "tt32261958",
+      "title": "Verity",
+      "year": "2026",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt32261958/img",
+      "imdbRating": 0.0,
+      "rt": 0,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "directors": [
+        "Michael Showalter"
+      ],
+      "cast": [
+        "Anne Hathaway",
+        "Dakota Johnson",
+        "Josh Hartnett"
+      ],
+      "writers": [
+        "Nick Antosca",
+        "Colleen Hoover",
+        "Will Honley"
+      ],
+      "overview": "Lowen Ashleigh gets hired by Jeremy Crawford to ghostwrite novels for his bestselling author wife Verity, who's unable to finish after an accident. Lowen uncovers Verity's disturbing truths while residing at the Crawfords' home to...",
+      "status": "watched",
+      "watchedAt": "08/11/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "👎",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "3.5/10 (beklenti hariç 6.5). Mantıksız final; Özlem'e önerdiğime üzüldüm.",
+          "watchedBy": "ss",
+          "date": "08/11/26",
+          "kaynak": "Sky JANUS 2026-11-08_00-56",
+          "tepki": "👎"
+        }
+      ],
+      "cineselectRating": 165
+    },
+    {
+      "id": "tmdb1423191",
+      "imdb": "tt35538033",
+      "title": "Resident Evil",
+      "year": "2026",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt35538033/img",
+      "imdbRating": 0.0,
+      "rt": 0,
+      "genres": [
+        "Action",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "directors": [
+        "Zach Cregger"
+      ],
+      "cast": [
+        "Austin Abrams",
+        "Paul Walter Hauser",
+        "Zach Cherry"
+      ],
+      "writers": [
+        "Zach Cregger",
+        "Shay Hatten"
+      ],
+      "overview": "Follows a hapless courier tasked with delivering a package to a remote hospital. He soon finds himself caught in the middle of an outbreak and must fight through hordes of mutated creatures to survive.",
+      "status": "watched",
+      "watchedAt": "04/10/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "👎",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "4/10, çok beğenmedim (Alien 9/10 çıpası).",
+          "watchedBy": "ss",
+          "date": "04/10/26",
+          "kaynak": "Sky JANUS 2026-10-04_19-13_chatgpt_SOS_resident-evil-2026-film-dna",
+          "tepki": "👎"
+        }
+      ],
+      "cineselectRating": 164
+    },
+    {
+      "id": "tmdb1275779",
+      "imdb": "tt15047880",
+      "title": "Disclosure Day",
+      "year": "2026",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt15047880/img",
+      "imdbRating": 6.4,
+      "rt": 0,
+      "genres": [
+        "Action",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "directors": [
+        "Steven Spielberg"
+      ],
+      "cast": [
+        "Emily Blunt",
+        "Josh O&apos;Connor",
+        "Colin Firth"
+      ],
+      "writers": [
+        "David Koepp",
+        "Steven Spielberg"
+      ],
+      "overview": "If you found out we weren't alone, if someone showed you, proved it to you, would that frighten you?",
+      "status": "watched",
+      "watchedAt": "01/08/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "👎",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "5/10. Yavaş tempo, yapay aksiyon, büyük açıklama bekletip tatmin vermiyor.",
+          "watchedBy": "ss",
+          "date": "01/08/26",
+          "kaynak": "Sky JANUS 2026-08-01_22-30_chatgpt_FILM_disclosure-day-coherence",
+          "tepki": "👎"
+        }
+      ],
+      "cineselectRating": 163
+    },
+    {
+      "id": "tmdb1329471",
+      "imdb": "tt33365126",
+      "title": "Carolina Caroline",
+      "year": "2026",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt33365126/img",
+      "imdbRating": 6.6,
+      "rt": 0,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Romance"
+      ],
+      "directors": [
+        "Adam Rehmeier"
+      ],
+      "cast": [
+        "Samara Weaving",
+        "Kyle Gallner",
+        "Kyra Sedgwick"
+      ],
+      "writers": [
+        "Tom Dean"
+      ],
+      "overview": "A young woman joins a charming con man on the run, leaving a trail of crime and passion as they hustle through the Southeast in search of her estranged mother.",
+      "status": "watched",
+      "watchedAt": "17/07/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "😐",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "Aile melodramı ağırlıklı, tarzımıza hitap etmedi; erkek başrol oyunculuğu iyiydi.",
+          "watchedBy": "ss",
+          "date": "17/07/26",
+          "kaynak": "Sky JANUS 2026-07-17_ChatGPT_Film_JANUS",
+          "tepki": "😐"
+        }
+      ],
+      "cineselectRating": 162
+    },
+    {
+      "id": "tmdb1631807",
+      "imdb": "tt37275992",
+      "title": "The Secret Woman",
+      "year": "2026",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt37275992/img",
+      "imdbRating": 0.0,
+      "rt": 0,
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        "Barbara Topsøe-Rothenborg"
+      ],
+      "cast": [
+        "Claes Bang",
+        "Ingrid Bolsø Berdal",
+        "Pål Sverre Hagen"
+      ],
+      "writers": [
+        "Anna Ekberg",
+        "Anders Rønnow Klarlund",
+        "Jacob Weinreich"
+      ],
+      "overview": "",
+      "status": "watched",
+      "watchedAt": "17/10/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "😐",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "İzledim, puan vermedim.",
+          "watchedBy": "ss",
+          "date": "17/10/26",
+          "kaynak": "Sky JANUS 2026-10-17_23-56_chatgpt_SOS_film-secimi-the-weight-platform-kontrolu",
+          "tepki": "😐"
+        }
+      ],
+      "cineselectRating": 161
+    },
+    {
+      "id": "tmdb1496696",
+      "imdb": "tt9213874",
+      "title": "Breeder",
+      "year": "2026",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt9213874/img",
+      "imdbRating": 0.0,
+      "rt": 0,
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "directors": [
+        "Alex Goyette"
+      ],
+      "cast": [
+        "Daniel Doheny",
+        "Dot-Marie Jones",
+        "Maddie Phillips"
+      ],
+      "writers": [
+        "Alex Goyette"
+      ],
+      "overview": "An eccentric poodle breeder lures a broke college student to her remote ranch with a promise of research funding. But, as he soon learns, there's a catch.",
+      "status": "watched",
+      "watchedAt": "07/12/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "😐",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "6/10.",
+          "watchedBy": "ss",
+          "date": "07/12/26",
+          "kaynak": "Sky JANUS 2026-12-07_23-14_chatgpt_SOS_film-dna-dark-matter-breeder-get-out",
+          "tepki": "😐",
+          "kimle": "Görkem"
+        }
+      ],
+      "cineselectRating": 160
+    },
+    {
+      "id": "tmdb290098",
+      "imdb": "tt4016934",
+      "title": "The Handmaiden",
+      "year": "2017",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt4016934/img",
+      "imdbRating": 8.1,
+      "rt": 0,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Thriller"
+      ],
+      "directors": [
+        "Park Chan-wook"
+      ],
+      "cast": [
+        "Kim Min-hee",
+        "Ha Jung-woo",
+        "Cho Jin-woong"
+      ],
+      "writers": [
+        "Chung Seo-kyung",
+        "Sarah Waters",
+        "Park Chan-wook"
+      ],
+      "overview": "In 1930s Korea, a girl is hired as a handmaiden to a Japanese heiress who lives a secluded life on a countryside estate. But the maid has a secret: She is a pickpocket recruited by a swindler to help seduce the Lady and steal her ...",
+      "status": "watched",
+      "watchedAt": "18/10/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "😐",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "≈6/10, 'tahmin ettiğimizden farklı gitti, çok hoşumuza gittiğini söyleyemem'.",
+          "watchedBy": "ss",
+          "date": "18/10/26",
+          "kaynak": "Sky JANUS 2026-10-18_21-46_chatgpt_SOS_handmaiden-film-dna-geri-bildirim",
+          "tepki": "😐",
+          "kimle": "Özlem"
+        }
+      ],
+      "cineselectRating": 159
+    },
+    {
+      "id": "tmdb950028",
+      "imdb": "tt14173636",
+      "title": "The Invite",
+      "year": "2026",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt14173636/img",
+      "imdbRating": 7.5,
+      "rt": 0,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "directors": [
+        "Olivia Wilde"
+      ],
+      "cast": [
+        "Seth Rogen",
+        "Olivia Wilde",
+        "Penélope Cruz"
+      ],
+      "writers": [
+        "Cesc Gay",
+        "Will McCormack",
+        "Rashida Jones"
+      ],
+      "overview": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places.",
+      "status": "watched",
+      "watchedAt": "27/08/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "👍",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "Rahatsız edici komik ama dikkati tutan, diyalog filmi; müzikleri çok güzel.",
+          "watchedBy": "ss",
+          "date": "27/08/26",
+          "kaynak": "Sky JANUS 2026-08-27_10-28_chatgpt_SOS_film-sohbeti-air-force-one-the-invite",
+          "tepki": "👍"
+        }
+      ],
+      "cineselectRating": 158
+    },
+    {
+      "id": "tmdb11615",
+      "imdb": "tt0289992",
+      "title": "The Life of David Gale",
+      "year": "2003",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt0289992/img",
+      "imdbRating": 7.5,
+      "rt": 0,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "directors": [
+        "Alan Parker"
+      ],
+      "cast": [
+        "Kevin Spacey",
+        "Kate Winslet",
+        "Laura Linney"
+      ],
+      "writers": [
+        "Charles Randolph"
+      ],
+      "overview": "A man against capital punishment is accused of murdering a fellow activist and is sent to death row.",
+      "status": "watched",
+      "watchedAt": "01/10/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "👍",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "'Güzel filmdi'; daha önce izlediğimizi sonradan fark ettik, finali hatırlamamıştık.",
+          "watchedBy": "ss",
+          "date": "01/10/26",
+          "kaynak": "Sky JANUS 2026-10-01_18-40_chatgpt_SOS_david-gale-dna-ve-dizi-oneri-listesi",
+          "tepki": "👍"
+        }
+      ],
+      "cineselectRating": 157
+    },
+    {
+      "id": "tmdb1368337",
+      "imdb": "tt33764258",
+      "title": "The Odyssey",
+      "year": "2026",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt33764258/img",
+      "imdbRating": 8.4,
+      "rt": 0,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "directors": [
+        "Christopher Nolan"
+      ],
+      "cast": [
+        "Matt Damon",
+        "Tom Holland",
+        "Anne Hathaway"
+      ],
+      "writers": [
+        "Christopher Nolan",
+        "Homer"
+      ],
+      "overview": "After the Trojan War, Odysseus faces a dangerous voyage back to Ithaca, meeting creatures like the Cyclops Polyphemus, Sirens, and Calypso along the way.",
+      "status": "watched",
+      "watchedAt": "01/08/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "😐",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "7/10. Uzun; canavarların kullanımı ve finaldeki insanüstü aksiyon bağı kopardı, 'bitsin diye çok bekledim'.",
+          "watchedBy": "ss",
+          "date": "01/08/26",
+          "kaynak": "Sky JANUS 2026-08-01_22-00_chatgpt_SOS_odyssey-film-degerlendirmesi",
+          "tepki": "😐"
+        }
+      ],
+      "cineselectRating": 156
+    },
+    {
+      "id": "tmdb860508",
+      "imdb": "tt11561116",
+      "title": "The Whisper Man",
+      "year": "2026",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt11561116/img",
+      "imdbRating": 0.0,
+      "rt": 0,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "directors": [
+        "James Ashcroft"
+      ],
+      "cast": [
+        "Robert De Niro",
+        "Michelle Monaghan",
+        "Adam Scott"
+      ],
+      "writers": [
+        "Ben Jacoby",
+        "Alex North",
+        "Chase Palmer"
+      ],
+      "overview": "A grieving father and his young son relocate to the quiet town of Featherbank, which was terrorized by a serial killer known as The Whisper Man 15 years earlier, while rumors circulated that Whisper Man worked with an accomplice.",
+      "status": "watched",
+      "watchedAt": "30/08/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "👍",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "7/10, 'güzel seçim'; favori değil.",
+          "watchedBy": "ss",
+          "date": "30/08/26",
+          "kaynak": "Sky JANUS 2026-08-30_09-55_chatgpt_FILM-DNA_2026-film-secim-deneyimi",
+          "tepki": "👍"
+        }
+      ],
+      "cineselectRating": 155
+    },
+    {
+      "id": "tmdb11208",
+      "imdb": "tt0324554",
+      "title": "Wicker Park",
+      "year": "2004",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt0324554/img",
+      "imdbRating": 6.9,
+      "rt": 0,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Romance"
+      ],
+      "directors": [
+        "Paul McGuigan"
+      ],
+      "cast": [
+        "Josh Hartnett",
+        "Diane Kruger",
+        "Matthew Lillard"
+      ],
+      "writers": [
+        "Gilles Mimouni",
+        "Brandon Boyce"
+      ],
+      "overview": "A young advertising executive searches obsessively for his ex-lover Lisa who disappeared two years earlier.",
+      "status": "watched",
+      "watchedAt": "20/10/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "👍",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "7.8/10. Bulmaca gibi kurgu, havaalanı sahnesi güçlü; romantizm dozu fazla.",
+          "watchedBy": "ss",
+          "date": "20/10/26",
+          "kaynak": "Sky JANUS 2026-10-20_01-59_chatgpt_SOS_wicker-park-film-zevki",
+          "tepki": "👍",
+          "kimle": "Özlem (ilk 1 saat)"
+        }
+      ],
+      "cineselectRating": 154
+    },
+    {
+      "id": "tmdb663260",
+      "imdb": "tt10341034",
+      "title": "Black Box",
+      "year": "2021",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt10341034/img",
+      "imdbRating": 7.2,
+      "rt": 0,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "directors": [
+        "Yann Gozlan"
+      ],
+      "cast": [
+        "Pierre Niney",
+        "Lou de Laâge",
+        "André Dussollier"
+      ],
+      "writers": [
+        "Yann Gozlan",
+        "Simon Moutaïrou",
+        "Nicolas Bouvet-Levrard"
+      ],
+      "overview": "A young and talented black box analyst is on a mission to solve the reason behind the deadly crash of a brand new aircraft.",
+      "status": "watched",
+      "watchedAt": "04/09/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "👍👍",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "Kara Kutu (Boîte noire): 'Tamam hatırladım beğenmiştim'. Teknik uzmanlıkla çözülen gizem, competence thriller.",
+          "watchedBy": "ss",
+          "date": "04/09/26",
+          "kaynak": "Sky JANUS 2026-09-04_23-52_chatgpt_SOS_film-dizi-dna-secim",
+          "tepki": "👍👍"
+        }
+      ],
+      "cineselectRating": 153
+    },
+    {
+      "id": "tmdb50348",
+      "imdb": "tt1189340",
+      "title": "The Lincoln Lawyer",
+      "year": "2011",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt1189340/img",
+      "imdbRating": 7.3,
+      "rt": 0,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "directors": [
+        "Brad Furman"
+      ],
+      "cast": [
+        "Matthew McConaughey",
+        "Marisa Tomei",
+        "Ryan Phillippe"
+      ],
+      "writers": [
+        "John Romano",
+        "Michael Connelly"
+      ],
+      "overview": "A defense lawyer lands a case defending a wealthy realtor's son who is accused of raping a prostitute, but he genuinely believes his client to be innocent and intends to prove it.",
+      "status": "watched",
+      "watchedAt": "05/12/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "👍👍",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "Beğendim; eski filmlerin kalitesi. Tekrar izlenecekler listesine girsin (Serkan 12 Ara).",
+          "watchedBy": "ss",
+          "date": "05/12/26",
+          "kaynak": "Sky JANUS 2026-12-05_17-50_chatgpt_SOS_lincoln-lawyer",
+          "tepki": "👍👍"
+        }
+      ],
+      "cineselectRating": 152
+    },
+    {
       "id": "tmdb359940",
       "imdb": "tt5027774",
       "title": "Three Billboards Outside Ebbing, Missouri",
@@ -1875,6 +2537,207 @@
     }
   ],
   "series": [
+    {
+      "id": "tmdb249565",
+      "imdb": "tt31842126",
+      "title": "The Good Daughter",
+      "year": "2026",
+      "type": "show",
+      "poster": "https://images.metahub.space/poster/small/tt31842126/img",
+      "imdbRating": 0.0,
+      "rt": 0,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "directors": [],
+      "cast": [
+        "Meghann Fahy",
+        "Rose Byrne",
+        "Audrey Grace Marshall"
+      ],
+      "writers": [],
+      "overview": "The Quinn sisters, Samantha and Charlotte, have spent the last twenty-eight years trying to piece together the lives that were fractured by a single night of violence.",
+      "status": "watched",
+      "watchedAt": "06/12/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "👎",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "İlk bölüm bitmeden bıraktık: 'beğenmedik, basit geldi oyunculuk'. Yapım kimliği kesin değil.",
+          "watchedBy": "ss",
+          "date": "06/12/26",
+          "kaynak": "Sky JANUS 2026-12-06_11-39_chatgpt_SOS_good-daughter-film-dna",
+          "tepki": "👎",
+          "kimle": "Özlem"
+        }
+      ],
+      "cineselectRating": 105
+    },
+    {
+      "id": "tmdb241609",
+      "imdb": "tt30459041",
+      "title": "Your Friends & Neighbors",
+      "year": "2025",
+      "type": "show",
+      "poster": "https://images.metahub.space/poster/small/tt30459041/img",
+      "imdbRating": 7.6,
+      "rt": 0,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "directors": [],
+      "cast": [
+        "Jon Hamm",
+        "Amanda Peet",
+        "Olivia Munn"
+      ],
+      "writers": [
+        "Jonathan Tropper"
+      ],
+      "overview": "A hedge fund manager resorts to burglary after losing his job, targeting wealthy neighbors to maintain his family's lifestyle.",
+      "status": "watched",
+      "watchedAt": "01/08/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "👎",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "1. bölüm, 'sarmadı gerisini izlemeyiz'.",
+          "watchedBy": "ss",
+          "date": "01/08/26",
+          "kaynak": "Sky JANUS 2026-08-01_22-32_chatgpt_FILM-DIZI_your-friends-neighbors-odyseus",
+          "tepki": "👎",
+          "kimle": "Özlem"
+        }
+      ],
+      "cineselectRating": 104
+    },
+    {
+      "id": "tmdb308007",
+      "imdb": "tt36786185",
+      "title": "The Altruists",
+      "year": "2026",
+      "type": "show",
+      "poster": "https://images.metahub.space/poster/small/tt36786185/img",
+      "imdbRating": 0.0,
+      "rt": 0,
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "directors": [],
+      "cast": [
+        "Julia Garner",
+        "Anthony Boyle",
+        "Eugene Young"
+      ],
+      "writers": [],
+      "overview": "Follows the tumultuous romance between FTX co-founder Sam Bankman-Fried and his girlfriend Caroline Ellison. It depicts their ambitious attempts to revolutionize the financial system, leading to a $36 billion fraud.",
+      "status": "watched",
+      "watchedAt": "12/12/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "👎",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "Beğenmedik, yarım bıraktık (29 Kas'ta 6. bölümdeydik; FTX hikâyesi ilgimizi çekmişti ama dizi tutmadı).",
+          "watchedBy": "ss",
+          "date": "12/12/26",
+          "kaynak": "Serkan 12 Ara (Boris CC sohbeti)",
+          "tepki": "👎",
+          "kimle": "Özlem"
+        }
+      ],
+      "cineselectRating": 103
+    },
+    {
+      "id": "tmdb133357",
+      "imdb": "tt15392100",
+      "title": "The Billion Dollar Code",
+      "year": "2021",
+      "type": "show",
+      "poster": "https://images.metahub.space/poster/small/tt15392100/img",
+      "imdbRating": 7.9,
+      "rt": 0,
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "directors": [],
+      "cast": [
+        "Leonard Scheicher",
+        "Marius Ahrendt",
+        "Mark Waschke"
+      ],
+      "writers": [],
+      "overview": "In 1990s Berlin, an artist and a hacker invented a new way to see the world. Years later, they reunite to sue Google for patent infringement on it.",
+      "status": "watched",
+      "watchedAt": "11/11/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "👍👍",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "Çok beğendim, ilgi alanıma çok uyuyor (Koray ve Işık önerdi).",
+          "watchedBy": "ss",
+          "date": "11/11/26",
+          "kaynak": "Sky JANUS 2026-11-11_20-52_chatgpt_SOS_dizi-ve-dacia-radyo-janus",
+          "tepki": "👍👍"
+        }
+      ],
+      "cineselectRating": 102
+    },
+    {
+      "id": "tmdb196322",
+      "imdb": "tt19231492",
+      "title": "Dark Matter",
+      "year": "2024",
+      "type": "show",
+      "poster": "https://images.metahub.space/poster/small/tt19231492/img",
+      "imdbRating": 7.6,
+      "rt": 0,
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "directors": [],
+      "cast": [
+        "Joel Edgerton",
+        "Jennifer Connelly",
+        "Alice Braga"
+      ],
+      "writers": [
+        "Blake Crouch"
+      ],
+      "overview": "A man is abducted into an alternate version of his life. Amid the mind-bending landscape of lives he could've lived, he embarks on a harrowing journey to get back to his true family and save them from a most terrifying foe: himself..",
+      "status": "watched",
+      "watchedAt": "07/12/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "👍👍👍",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "İki sezonu bitirdim, 8.5/10; 'kesinlikle bayıldım' (12 Ara), Watch Again.",
+          "watchedBy": "ss",
+          "date": "07/12/26",
+          "kaynak": "Sky JANUS 2026-12-07_23-14 + Serkan 12 Ara",
+          "tepki": "👍👍👍"
+        }
+      ],
+      "cineselectRating": 101
+    },
     {
       "watchedEmoji": "😐",
       "watchedAt": "12/11/25",
