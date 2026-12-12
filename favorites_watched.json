@@ -1,2240 +1,2287 @@
 {
-    "movies": [
+  "movies": [
+    {
+      "id": "tmdb265195",
+      "imdb": "tt3011894",
+      "title": "Wild Tales",
+      "year": "2014",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt3011894/img",
+      "imdbRating": 8.1,
+      "rt": 0,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Thriller"
+      ],
+      "directors": [
+        "Damián Szifron"
+      ],
+      "cast": [
+        "Darío Grandinetti",
+        "María Marull",
+        "Mónica Villa"
+      ],
+      "writers": [
+        "Julian Loyola",
+        "Germán Servidio",
+        "Damián Szifron"
+      ],
+      "overview": "Six short stories that explore the extremities of human behavior involving people in distress.",
+      "status": "watched",
+      "watchedAt": "12/12/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "👍👍👍",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
         {
-            "watchedEmoji": "😐",
-            "watchedAt": "12/11/25",
-            "title": "TRON: Legacy",
-            "genres": [
-                "Action",
-                "Adventure",
-                "Sci-Fi",
-                "Science Fiction"
-            ],
-            "year": "2010",
-            "imdb": "tt1104001",
-            "overview": "Sam Flynn, the tech-savvy and daring son of Kevin Flynn, investigates his father's disappearance and is pulled into The Grid. With the help of a mysterious program named Quorra, Sam quests to stop evil dictator Clu from crossing into the real world.",
-            "id": "tmdb20526",
-            "imdbRating": 6.8,
-            "type": "movie",
-            "cineselectRating": 147,
-            "watchedBy": "ss",
-            "cast": [
-                "Jeff Bridges",
-                "Garrett Hedlund",
-                "Olivia Wilde",
-                "Bruce Boxleitner",
-                "James Frain",
-                "Beau Garrett",
-                "Michael Sheen",
-                "Serinda Swan",
-                "Yaya DaCosta"
-            ],
-            "directors": [
-                "Joseph Kosinski",
-                "Pete Whyte",
-                "Bruce Franklin",
-                "David Klohn",
-                "Portia Tickell",
-                "Elspeth Grafton",
-                "Shaun Moskie"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/vuifSABRpSnxCAOxEnWpNbZSXpp.jpg",
-            "blacklistedAt": null,
-            "writers": [
-                "Edward Kitsis",
-                "Adam Horowitz",
-                "Brian Klugman",
-                "Bonnie MacBird",
-                "Steven Lisberger",
-                "Lee Sternthal"
-            ],
-            "rt": 51,
-            "status": "watched"
-        },
-        {
-            "watchedEmoji": "😐",
-            "watchedAt": "12/11/25",
-            "title": "TRON: Ares",
-            "genres": [
-                "Action",
-                "Adventure",
-                "Sci-Fi",
-                "Science Fiction"
-            ],
-            "year": "2025",
-            "imdb": "tt6604188",
-            "overview": "A highly sophisticated Program called Ares is sent from the digital world into the real world on a dangerous mission, marking humankind's first encounter with A.I. beings.",
-            "id": "tmdb533533",
-            "imdbRating": 6.7,
-            "type": "movie",
-            "cineselectRating": 147,
-            "watchedBy": "ss",
-            "cast": [
-                "Evan Peters",
-                "Jeff Bridges",
-                "Jared Leto",
-                "Greta Lee",
-                "Gillian Anderson",
-                "Jodie Turner-Smith",
-                "Hasan Minhaj",
-                "Arturo Castro",
-                "Cameron Monaghan"
-            ],
-            "directors": [
-                "Joachim Rønning",
-                "Donald Sparks",
-                "Tom Struthers",
-                "Scott Rogers",
-                "Chelsea Colquhoun"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/chpWmskl3aKm1aTZqUHRCtviwPy.jpg",
-            "blacklistedAt": null,
-            "writers": [
-                "Jesse Wigutow",
-                "David DiGilio",
-                "Steven Lisberger",
-                "Bonnie MacBird"
-            ],
-            "rt": 53,
-            "status": "watched"
-        },
-        {
-            "watchedEmoji": "😐",
-            "watchedAt": "12/11/25",
-            "title": "Tron",
-            "genres": [
-                "Action",
-                "Adventure",
-                "Sci-Fi",
-                "Science Fiction"
-            ],
-            "year": "1982",
-            "imdb": "tt0084827",
-            "overview": "When brilliant video game maker Flynn hacks the mainframe of his ex-employer, he is beamed inside an astonishing digital world...And becomes part of the very game he is designing. In his mission through cyberspace, Flynn matches wits with a maniacal Master Control Program and teams up with Tron, a security measure created to bring balance to the digital environment.",
-            "id": "tmdb97",
-            "imdbRating": 6.7,
-            "type": "movie",
-            "cineselectRating": 147,
-            "watchedBy": "ss",
-            "cast": [
-                "Jeff Bridges",
-                "Bruce Boxleitner",
-                "David Warner",
-                "Cindy Morgan",
-                "Barnard Hughes",
-                "Dan Shor",
-                "Peter Jurasik",
-                "Tony Stephano",
-                "Craig Chudy"
-            ],
-            "directors": [
-                "Steven Lisberger"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/zwSFEczP7AzqugAHHIX3zHniT0t.jpg",
-            "blacklistedAt": null,
-            "writers": [
-                "Steven Lisberger",
-                "Bonnie MacBird"
-            ],
-            "rt": 60,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt1186830",
-            "watchedEmoji": null,
-            "title": "Agora",
-            "year": "2009",
-            "genres": [
-                "Adventure",
-                "Biography",
-                "Drama",
-                "History"
-            ],
-            "rt": 56,
-            "imdbRating": 7.1,
-            "id": "tmdb26428",
-            "overview": "A historical drama set in Roman Egypt, concerning philosopher Hypatia of Alexandria and her relationship with her slave Davus, who is torn between his love for her and the possibility of gaining his freedom by joining the rising tide of Christianity.",
-            "type": "movie",
-            "cineselectRating": 149,
-            "watchedBy": "öz❤️ss",
-            "cast": [
-                "Rachel Weisz",
-                "Max Minghella",
-                "Oscar Isaac",
-                "Ashraf Barhom",
-                "Michael Lonsdale",
-                "Rupert Evans",
-                "Homayoun Ershadi",
-                "Sami Samir",
-                "Richard Durden"
-            ],
-            "directors": [
-                "Alejandro Amenábar",
-                "Carmen Soriano"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/1xsFa6I5vDd2UI1AJ1tsW7BUChv.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "watchedBy": "öz",
-                    "text": "izledik bunu ama Görkem de izlesin",
-                    "date": "04/11/25"
-                }
-            ],
-            "writers": [
-                "Alejandro Amenábar",
-                "Mateo Gil"
-            ],
-            "watchedAt": "04/11/25",
-            "status": "watched"
-        },
-        {
-            "imdb": "tt0496634",
-            "watchedEmoji": "😐",
-            "title": "The Countess",
-            "year": "2009",
-            "genres": [
-                "Biography",
-                "Drama",
-                "History",
-                "Thriller",
-                "Mystery",
-                "Horror"
-            ],
-            "rt": 0,
-            "imdbRating": 6.2,
-            "id": "tmdb8316",
-            "overview": "Kingdom of Hungary, 17th century. As she gets older, powerful Countess Erzsébet Báthory (1560-1614), blinded by the passion that she feels for a younger man, succumbs to the mad delusion that blood will keep her young and beautiful forever.",
-            "type": "movie",
-            "cineselectRating": 149,
-            "watchedBy": "öz❤️ss",
-            "cast": [
-                "Julie Delpy",
-                "Daniel Brühl",
-                "William Hurt",
-                "Anamaria Marinca",
-                "Maria Simon",
-                "Sebastian Blomberg",
-                "Adriana Altaras",
-                "Charly Hübner",
-                "Andy Gätjen"
-            ],
-            "directors": [
-                "Julie Delpy",
-                "Thorne Mutert",
-                "Scott Kirby",
-                "Caroline Veyssière"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/nnksbKPiwDZS5x9O64OU94hJ15g.jpg",
-            "blacklistedAt": null,
-            "writers": [
-                "Julie Delpy"
-            ],
-            "watchedAt": "04/11/25",
-            "status": "watched"
-        },
-        {
-            "watchedEmoji": "😐",
-            "rt": 0,
-            "title": "Something the Lord Made",
-            "genres": [
-                "Biography",
-                "Drama",
-                "TV Movie"
-            ],
-            "year": "2004",
-            "imdb": "tt0386792",
-            "imdbRating": 8.1,
-            "id": "tmdb20544",
-            "overview": "A dramatization of the relationship between heart surgery pioneers Alfred Blalock and Vivien Thomas.",
-            "type": "movie",
-            "cineselectRating": 71,
-            "watchedBy": "öz❤️ss",
-            "cast": [
-                "Cliff McMullen",
-                "Yasiin Bey",
-                "Luray Cooper",
-                "Alan Rickman",
-                "Kyra Sedgwick",
-                "Gabrielle Union",
-                "Merritt Wever",
-                "Charles S. Dutton",
-                "Mary Stuart Masterson"
-            ],
-            "directors": [
-                "Joseph Sargent"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/lk2wEO6Rt3mnZmfRTu8wvYiGPmp.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "watchedBy": "öz",
-                    "text": "Gerçek hayat hikayesiymiş dr.thomas ‘ın büstü var Hopkins üniversitesinde",
-                    "date": "20/10/25"
-                }
-            ],
-            "writers": [
-                "Peter Silverman",
-                "Robert Caswell"
-            ],
-            "watchedAt": "20/10/25",
-            "status": "watched"
-        },
-        {
-            "watchedEmoji": null,
-            "imdb": "tt0109579",
-            "title": "Death and the Maiden",
-            "genres": [
-                "Drama",
-                "Mystery",
-                "Thriller"
-            ],
-            "year": 1994,
-            "rt": 82,
-            "overview": "A political activist is convinced that her guest is a man who once tortured her for the government.",
-            "id": "10531",
-            "imdbRating": 7.2,
-            "type": "movie",
-            "cineselectRating": 71,
-            "watchedBy": "ss",
-            "cast": [
-                "Sigourney Weaver",
-                "Ben Kingsley",
-                "Stuart Wilson",
-                "Krystia Mova",
-                "Jonathan Vega",
-                "Rodolphe Vega",
-                "Gilberto Cortés",
-                "Jorge Cruz",
-                "Carlos Moreno"
-            ],
-            "directors": [
-                "Roman Polanski",
-                "Sylvette Baudrot"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/hlUXQ2aEuYDEE0ok7DORE4uffjl.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "watchedBy": "ss",
-                    "text": "bir baş yapıt değil ama  sürükleyici ve Sigourney Weaver için izlenir",
-                    "date": "12/10/25"
-                }
-            ],
-            "writers": [
-                "Ariel Dorfman",
-                "Rafael Yglesias"
-            ],
-            "watchedAt": "12/10/25",
-            "status": "watched"
-        },
-        {
-            "imdb": "tt0209144",
-            "watchedEmoji": "😐",
-            "title": "Memento",
-            "year": "2000",
-            "genres": [
-                "Drama",
-                "Mystery",
-                "Thriller"
-            ],
-            "rt": 94,
-            "overview": "Leonard Shelby is tracking down the man who raped and murdered his wife. The difficulty of locating his wife's killer, however, is compounded by the fact that he suffers from a rare, untreatable form of short-term memory loss. Although he can recall details of life before his accident, Leonard cannot remember what happened fifteen minutes ago, where he's going, or why.",
-            "id": "tmdb77",
-            "imdbRating": 8.4,
-            "type": "movie",
-            "cineselectRating": 145,
-            "watchedBy": "ss",
-            "cast": [
-                "Guy Pearce",
-                "Carrie-Anne Moss",
-                "Joe Pantoliano",
-                "Mark Boone Junior",
-                "Russ Fega",
-                "Jorja Fox",
-                "Stephen Tobolowsky",
-                "Harriet Sansom Harris",
-                "Thomas Lennon"
-            ],
-            "directors": [
-                "Christopher Nolan",
-                "Steve Gehrke",
-                "Chris Edmonds"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/fKTPH2WvH8nHTXeBYBVhawtRqtR.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "watchedBy": "ss",
-                    "text": "İkinci kez izledim neyin yakan Nolan filmi",
-                    "date": "06/10/25"
-                }
-            ],
-            "writers": [
-                "Christopher Nolan",
-                "Jonathan Nolan"
-            ],
-            "watchedAt": "06/10/25",
-            "status": "watched"
-        },
-        {
-            "imdb": "tt0980970",
-            "watchedAt": "05/10/25",
-            "title": "The Chronicles of Narnia: The Voyage of the Dawn Treader",
-            "year": "2010",
-            "genres": [
-                "Adventure",
-                "Family",
-                "Fantasy"
-            ],
-            "watchedEmoji": "😐",
-            "imdbRating": 6.3,
-            "id": "tmdb10140",
-            "overview": "This time around Edmund and Lucy Pevensie, along with their pesky cousin Eustace Scrubb find themselves swallowed into a painting and on to a fantastic Narnian ship headed for the very edges of the world.",
-            "type": "movie",
-            "cineselectRating": 73,
-            "watchedBy": "s❤️d",
-            "cast": [
-                "Ben Barnes",
-                "Skandar Keynes",
-                "Georgie Henley",
-                "Will Poulter",
-                "Anna Popplewell",
-                "Tilda Swinton",
-                "William Moseley",
-                "Simon Pegg",
-                "Liam Neeson"
-            ],
-            "directors": [
-                "Michael Apted",
-                "Deborah Antoniou",
-                "Bish Bishop",
-                "David Cain",
-                "Breeze Callahan",
-                "Brendan Campbell",
-                "Erin Lander",
-                "John Mahaffie",
-                "Stuart Morrice",
-                "Jaesung Oh",
-                "Jeff Okabayashi",
-                "Matt Schulman",
-                "Greg Spiller",
-                "Jo Suna",
-                "Joshua Watkins",
-                "Peter McLennan",
-                "Victoria Sullivan"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/pP27zlm9yeKrCeDZLFLP2HKELot.jpg",
-            "blacklistedAt": null,
-            "writers": [
-                "Christopher Markus",
-                "Stephen McFeely",
-                "Michael Petroni",
-                "C. S. Lewis"
-            ],
-            "rt": 50,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt0780516",
-            "watchedEmoji": "😐",
-            "title": "Flawless",
-            "year": "2007",
-            "rt": 56,
-            "genres": [
-                "Crime",
-                "Drama",
-                "Thriller"
-            ],
-            "overview": "A female executive and a night janitor conspire to commit a daring diamond heist from their mutual employer, The London Diamond Corporation.",
-            "id": "tmdb13195",
-            "imdbRating": 6.7,
-            "type": "movie",
-            "cineselectRating": 75,
-            "watchedBy": "öz❤️ss",
-            "cast": [
-                "Demi Moore",
-                "Michael Caine",
-                "Lambert Wilson",
-                "Nathaniel Parker",
-                "Shaughan Seymour",
-                "Nicholas Jones",
-                "Joss Ackland",
-                "Silas Carson",
-                "Derren Nesbitt"
-            ],
-            "directors": [
-                "Michael Radford"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/qENzVKfdyNBAwShcS0YhWeJe34M.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "date": "05/10/25",
-                    "text": "çok başarılı bulduk filmi eski bir film ama izlememişiz harikaydı",
-                    "watchedBy": "öz❤️ss"
-                }
-            ],
-            "writers": [
-                "Edward Anderson"
-            ],
-            "watchedAt": "05/10/25",
-            "status": "watched"
-        },
-        {
-            "imdb": "tt26238710",
-            "watchedEmoji": "👍",
-            "title": "Sketch",
-            "genres": [
-                "Adventure",
-                "Comedy",
-                "Family",
-                "Fantasy"
-            ],
-            "year": "2025",
-            "rt": 94,
-            "imdbRating": 7.2,
-            "id": "tmdb1319969",
-            "overview": "When a young girl’s sketchbook falls into a strange pond, her drawings come to life—chaotic, real, and on the loose. As the town descends into chaos, her family must reunite and stop the monsters they never meant to unleash.",
-            "type": "movie",
-            "cineselectRating": 73,
-            "watchedBy": "s❤️d",
-            "cast": [
-                "Tony Hale",
-                "D'Arcy Carden",
-                "Bianca Belle",
-                "Kue Lawrence",
-                "Kalon Cox",
-                "Jaxen Kenner",
-                "Genesis Rose Brown",
-                "Randa Newman",
-                "Allie McCulloch"
-            ],
-            "directors": [
-                "Seth Worley"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/sxiDj3dTgZuCPkx30Jvyq8K9QUV.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "date": "28/09/25",
-                    "text": "Derin’le izledik köyde . Senaryo çok güzel konu beğendik",
-                    "watchedBy": "ss"
-                }
-            ],
-            "writers": [
-                "Seth Worley"
-            ],
-            "watchedAt": "05/10/25",
-            "status": "watched"
-        },
-        {
-            "imdb": "tt0499448",
-            "watchedEmoji": "👍",
-            "title": "The Chronicles of Narnia: Prince Caspian",
-            "year": "2008",
-            "rt": 66,
-            "genres": [
-                "Action",
-                "Adventure",
-                "Family",
-                "Fantasy"
-            ],
-            "imdbRating": 6.5,
-            "id": "tmdb2454",
-            "overview": "One year after their incredible adventures in the Lion, the Witch and the Wardrobe, Peter, Edmund, Lucy and Susan Pevensie return to Narnia to aid a young prince whose life has been threatened by the evil King Miraz. Now, with the help of a colorful cast of new characters, including Trufflehunter the badger and Nikabrik the dwarf, the Pevensie clan embarks on an incredible quest to ensure that Narnia is returned to its rightful heir.",
-            "type": "movie",
-            "cineselectRating": 73,
-            "watchedBy": "s❤️d",
-            "cast": [
-                "Ben Barnes",
-                "Skandar Keynes",
-                "Georgie Henley",
-                "William Moseley",
-                "Anna Popplewell",
-                "Tilda Swinton",
-                "Peter Dinklage",
-                "Sergio Castellitto",
-                "Eddie Izzard"
-            ],
-            "directors": [
-                "Andrew Adamson",
-                "Jakub Dvorak",
-                "Alexa Alden",
-                "Phil Jones",
-                "Michaela Strnadová",
-                "Jen Butcher",
-                "Martina Götthansova",
-                "Ludek Vomacka",
-                "Allan Poppleton",
-                "Frantisek Rezek",
-                "Emma Hinton",
-                "Jane McCurdy",
-                "Jeff Okabayashi",
-                "Richard Matthews",
-                "John Mahaffie",
-                "Dean Wright",
-                "K.C. Hodenfield",
-                "Amand Weaver",
-                "Stephanie Weststrate",
-                "Martin Sebik",
-                "Vlastimil Kadeřábek",
-                "Bryan Lee Hudkins",
-                "Gabriel Reid"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/qxz3WIyjZiSKUhaTIEJ3c1GcC9z.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "date": "02/10/25",
-                    "text": "dün bir başladık ... prens li mrensli imdb si düşük müş ama bakacağız",
-                    "watchedBy": "s❤️d"
-                }
-            ],
-            "writers": [
-                "Andrew Adamson",
-                "Christopher Markus",
-                "Stephen McFeely",
-                "C. S. Lewis"
-            ],
-            "watchedAt": "02/10/25",
-            "status": "watched"
-        },
-        {
-            "imdb": "tt0363771",
-            "watchedEmoji": "👍",
-            "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
-            "year": "2005",
-            "rt": 76,
-            "genres": [
-                "Adventure",
-                "Family",
-                "Fantasy"
-            ],
-            "imdbRating": 6.9,
-            "id": "tmdb411",
-            "overview": "Siblings Lucy, Edmund, Susan and Peter step through a magical wardrobe and find the land of Narnia. There, they discover a charming, once peaceful kingdom that has been plunged into eternal winter by the evil White Witch, Jadis. Aided by the wise and magnificent lion, Aslan, the children lead Narnia into a spectacular, climactic battle to be free of the Witch's glacial powers forever.",
-            "type": "movie",
-            "cineselectRating": 73,
-            "watchedBy": "s❤️d",
-            "cast": [
-                "Tilda Swinton",
-                "Georgie Henley",
-                "William Moseley",
-                "Anna Popplewell",
-                "Skandar Keynes",
-                "Liam Neeson",
-                "James McAvoy",
-                "Jim Broadbent",
-                "Ray Winstone"
-            ],
-            "directors": [
-                "Andrew Adamson",
-                "Sarah Rose",
-                "K.C. Hodenfield",
-                "Jeff Okabayashi",
-                "Emma Hinton",
-                "Phil Neilson",
-                "Katie Flannigan",
-                "Simon Ambridge",
-                "Chris Castaldi",
-                "Maria Czech",
-                "Vojta Hlavicka",
-                "Katie Hutchinson",
-                "Gene Keelan",
-                "Jiří Ostrý",
-                "Frantisek Rezek",
-                "Tony Simpson",
-                "Mary Soan",
-                "Anton Steel",
-                "Rpin Suwannath",
-                "Mark Taylor",
-                "Terri Kilmartin",
-                "Jo Warren",
-                "Amand Weaver",
-                "Dean Wright"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/iREd0rNCjYdf5Ar0vfaW32yrkm.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "date": "02/10/25",
-                    "text": "baba, sketch filmine benzer film bul bana dedi Derin'lik biz de bulduk yarısını köy yolunda yarısını evde yarısını yalnız yarısını beraber izledik",
-                    "watchedBy": "s❤️d"
-                }
-            ],
-            "writers": [
-                "Ann Peacock",
-                "Andrew Adamson",
-                "Christopher Markus",
-                "Stephen McFeely",
-                "C. S. Lewis"
-            ],
-            "watchedAt": "02/10/25",
-            "status": "watched"
-        },
-        {
-            "imdb": "tt0259711",
-            "watchedEmoji": "😐",
-            "title": "Vanilla Sky",
-            "year": "2001",
-            "genres": [
-                "Fantasy",
-                "Mystery",
-                "Romance",
-                "Science Fiction"
-            ],
-            "rt": 41,
-            "imdbRating": 6.9,
-            "id": "tmdb1903",
-            "overview": "David Aames has it all: wealth, good looks and gorgeous women on his arm. But just as he begins falling for the warmhearted Sofia, his face is horribly disfigured in a car accident. That's just the beginning of his troubles as the lines between illusion and reality, between life and death, are blurred.",
-            "type": "movie",
-            "cineselectRating": 88,
-            "watchedBy": "ss",
-            "cast": [
-                "Tom Cruise",
-                "Penélope Cruz",
-                "Cameron Diaz",
-                "Kurt Russell",
-                "Jason Lee",
-                "Noah Taylor",
-                "Timothy Spall",
-                "Tilda Swinton",
-                "Michael Shannon"
-            ],
-            "directors": [
-                "Cameron Crowe",
-                "Dianne Dreyer",
-                "Ana Maria Quintana",
-                "Buddy Joe Hooker",
-                "Stephen E. Hagen",
-                "Jonathan Sanger",
-                "David McGiffert"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/cAh2pCiNPftsY3aSqJuIOde7uWr.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "date": "30/09/25",
-                    "text": "Çok bölük pörçük izledim konuyu anlamak  için ChatGPT yaptım çok güzel konusu varmış 🙂",
-                    "watchedBy": "ss"
-                }
-            ],
-            "writers": [
-                "Alejandro Amenábar",
-                "Mateo Gil",
-                "Cameron Crowe"
-            ],
-            "watchedAt": "30/09/25",
-            "status": "watched"
-        },
-        {
-            "imdb": "tt1392214",
-            "rt": 81,
-            "title": "Prisoners",
-            "year": "2013",
-            "watchedEmoji": "👍",
-            "genres": [
-                "Crime",
-                "Drama",
-                "Mystery",
-                "Thriller"
-            ],
-            "imdbRating": 8.2,
-            "id": "tmdb146233",
-            "overview": "Keller Dover is facing every parent’s worst nightmare. His six-year-old daughter, Anna, is missing, together with her young friend, Joy, and as minutes turn to hours, panic sets in. The only lead is a dilapidated RV that had earlier been parked on their street.",
-            "type": "movie",
-            "cineselectRating": 73,
-            "watchedBy": "ss",
-            "cast": [
-                "Hugh Jackman",
-                "Jake Gyllenhaal",
-                "Viola Davis",
-                "Maria Bello",
-                "Terrence Howard",
-                "Melissa Leo",
-                "Paul Dano",
-                "Dylan Minnette",
-                "Zoë Soul"
-            ],
-            "directors": [
-                "Denis Villeneuve",
-                "Michael Saunders",
-                "Gail Hunter",
-                "Karen Davis",
-                "Donald Sparks"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/jsS3a3ep2KyBVmmiwaz3LvK49b1.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "watchedBy": "ss",
-                    "text": "Merak ediyorum eski ve imdb si yüksek",
-                    "date": "07/09/25"
-                },
-                {
-                    "date": "28/09/25",
-                    "text": "İzledim tek başıma oyunculuk ta senaryo da yi tekrar izlenir",
-                    "watchedBy": "ss"
-                }
-            ],
-            "writers": [
-                "Aaron Guzikowski"
-            ],
-            "watchedAt": "28/09/25",
-            "status": "watched"
-        },
-        {
-            "imdb": "tt22375054",
-            "watchedEmoji": "😐",
-            "title": "Strange Darling",
-            "year": "2024",
-            "watchedAt": "21/09/25",
-            "genres": [
-                "Horror",
-                "Thriller",
-                "Crime"
-            ],
-            "imdbRating": 7.1,
-            "id": "tmdb1029281",
-            "overview": "Nothing is what it seems when a twisted one-night stand spirals into a serial killer’s vicious murder spree.",
-            "type": "movie",
-            "cineselectRating": 71,
-            "watchedBy": "öz❤️ss",
-            "cast": [
-                "Willa Fitzgerald",
-                "Kyle Gallner",
-                "Madisen Beaty",
-                "Bianca A. Santos",
-                "Steven Michael Quezada",
-                "Ed Begley Jr.",
-                "Barbara Hershey",
-                "Denise Grayson",
-                "Eugenia Kuzmina"
-            ],
-            "directors": [
-                "JT Mollner",
-                "James Grayford"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/kWNCRgt3ocv19bYO0sk7TRuZuFY.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "watchedBy": "öz❤️ss",
-                    "text": "Tam ters köşe 👍 beğendik pazar gece gece  son seçim di",
-                    "date": "21/09/25"
-                }
-            ],
-            "writers": [
-                "JT Mollner"
-            ],
-            "rt": 96,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt8092118",
-            "watchedEmoji": "👍👍👍",
-            "title": "Fate",
-            "year": "2024",
-            "watchedAt": "21/09/25",
-            "genres": [
-                "Animation",
-                "Adventure",
-                "Drama",
-                "Romance",
-                "Fantasy",
-                "Action"
-            ],
-            "imdbRating": 7.9,
-            "id": "tmdb1368165",
-            "overview": "The battle rages on as Shirou continues to protect Sakura, now consumed by the darkness. He joins forces with Rin to end the Holy Grail War, while Illyasviel, who knows the truth behind it, confronts her fate. Amidst the chaos, Zouken plots to manipulate Sakura for his own desires. The final fight begins.",
-            "type": "movie",
-            "cineselectRating": 74,
-            "watchedBy": "öz❤️ss",
-            "cast": [
-                "Yu Asakawa",
-                "Michael Donovan",
-                "Melissa Fahn",
-                "Noriaki Sugiyama",
-                "Noriko Shitaya",
-                "Ayako Kawasumi",
-                "Kana Ueda",
-                "Mai Kadowaki",
-                "Miki Ito"
-            ],
-            "directors": [
-                "Tomonori Sudô",
-                "Takuro Takahashi",
-                "Tomonori Sudo",
-                "Takahiro Miura",
-                "Ken Takahashi",
-                "Takuya Nonaka",
-                "Kei Tsunematsu"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/yonelGVN7h4HSFC5H99EfzygiZe.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "date": "21/09/25",
-                    "text": "Güzel filmmiş bir ara izleyelim, orijinal ismi MUKADDERAT",
-                    "watchedBy": "öz"
-                },
-                {
-                    "date": "07/09/25",
-                    "text": "bu flimin imdb linki doğru yere gitmiyor ama burada yer alsın diye ekledim",
-                    "watchedBy": "ss"
-                },
-                {
-                    "date": "21/09/25",
-                    "text": "Şimdi başladık güzel eğlenceli başladı 🙂 öyle de bitti pazar günü telefonla takılırken izlenecek filmlerden..",
-                    "watchedBy": "öz❤️ss"
-                }
-            ],
-            "writers": [
-                "Kinoko Nasu",
-                "Akira Hiyama"
-            ],
-            "rt": 0,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt5715874",
-            "watchedEmoji": "😐",
-            "title": "The Killing of a Sacred Deer",
-            "year": "2017",
-            "rt": 79,
-            "genres": [
-                "Drama",
-                "Horror",
-                "Mystery",
-                "Thriller"
-            ],
-            "imdbRating": 7.0,
-            "id": "tmdb399057",
-            "overview": "Dr. Steven Murphy is a renowned cardiovascular surgeon who presides over a spotless household with his wife and two children. Lurking at the margins of his idyllic suburban existence is Martin, a fatherless teen who insinuates himself into the doctor's life in gradually unsettling ways.",
-            "type": "movie",
-            "cineselectRating": 69,
-            "watchedBy": "öz❤️ss",
-            "cast": [
-                "Barry G. Bernson",
-                "Herb Caillouet",
-                "Bill Camp",
-                "Colin Farrell",
-                "Nicole Kidman",
-                "Barry Keoghan",
-                "Raffey Cassidy",
-                "Sunny Suljic",
-                "Alicia Silverstone"
-            ],
-            "directors": [
-                "Yorgos Lanthimos",
-                "Belle Francisco",
-                "Atilla Salih Yücer",
-                "Peter Wolf"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/e4DGlsc9g0h5AyoyvvAuIRnofN7.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "date": "20/09/25",
-                    "text": "Hayret izlememişiz bunfilmi  Kidman ve Ferral a rağmen",
-                    "watchedBy": "öz❤️ss"
-                },
-                {
-                    "date": "21/09/25",
-                    "text": "lanete inanır mısın ?çok kasvetli",
-                    "watchedBy": "öz❤️ss"
-                }
-            ],
-            "writers": [
-                "Yorgos Lanthimos",
-                "Efthimis Filippou",
-                "Efthymis Filippou"
-            ],
-            "watchedAt": "20/09/25",
-            "status": "watched"
-        },
-        {
-            "imdb": "tt27534307",
-            "rt": 82,
-            "title": "Speak No Evil",
-            "year": "2024",
-            "watchedEmoji": "👍",
-            "genres": [
-                "Drama",
-                "Horror",
-                "Thriller"
-            ],
-            "imdbRating": 6.8,
-            "id": "tmdb1114513",
-            "overview": "When an American family is invited to spend the weekend at the idyllic country estate of a charming British family they befriended on vacation, what begins as a dream holiday soon warps into a snarled psychological nightmare.",
-            "type": "movie",
-            "cineselectRating": 71,
-            "watchedBy": "öz❤️ss",
-            "cast": [
-                "James McAvoy",
-                "Mackenzie Davis",
-                "Scoot McNairy",
-                "Aisling Franciosi",
-                "Alix West Lefler",
-                "Dan Hough",
-                "Kris Hitchen",
-                "Motaz Malhees",
-                "Jakob Højlev Jørgensen"
-            ],
-            "directors": [
-                "James Watkins",
-                "Caroline Bowker",
-                "Alexander Holt",
-                "Tom Rye",
-                "Helen Fraser",
-                "Francesca Kaimer Millea",
-                "Rio Sneddon",
-                "Ella Rankin",
-                "Simon Duric",
-                "Terry McShane"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/6NwAlU6ZH6ua3sYpFAUpUnoKUmi.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "watchedBy": "ss",
-                    "text": "Çok iyi gerilim .Filmi yarıda kapatmak istedim şu an izlerken yazıyorum şok gerginim",
-                    "date": "12/09/25"
-                }
-            ],
-            "writers": [
-                "James Watkins",
-                "Christian Tafdrup",
-                "Mads Tafdrup"
-            ],
-            "watchedAt": "12/09/25",
-            "status": "watched"
-        },
-        {
-            "imdb": "tt0066921",
-            "watchedEmoji": "👍👍",
-            "title": "A Clockwork Orange",
-            "year": "1971",
-            "watchedAt": "12/09/25",
-            "genres": [
-                "Crime",
-                "Sci-Fi",
-                "Science Fiction"
-            ],
-            "imdbRating": 8.2,
-            "id": "tmdb185",
-            "overview": "In a near-future Britain, young Alexander DeLarge and his pals get their kicks beating and raping anyone they please. When not destroying the lives of others, Alex swoons to the music of Beethoven. The state, eager to crack down on juvenile crime, gives an incarcerated Alex the option to undergo an invasive procedure that'll rob him of all personal agency. In a time when conscience is a commodity, can Alex change his tune?",
-            "type": "movie",
-            "cineselectRating": 82,
-            "watchedBy": "ss",
-            "cast": [
-                "Malcolm McDowell",
-                "Patrick Magee",
-                "Michael Bates",
-                "Carl Duering",
-                "Warren Clarke",
-                "James Marcus",
-                "Michael Tarn",
-                "Miriam Karlin",
-                "Adrienne Corri"
-            ],
-            "directors": [
-                "Stanley Kubrick",
-                "Derek Cracknell",
-                "Dusty Symonds",
-                "June Randall"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/4sHeTAp65WrSSuc05nRBKddhBxO.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "watchedBy": "ss",
-                    "text": "Kubrick filmlerini chat gpt ile analiz ediyor tartışıyoruz 2001/eyeswideshot şimdi de bu",
-                    "date": "10/09/25"
-                }
-            ],
-            "writers": [
-                "Stanley Kubrick",
-                "Anthony Burgess"
-            ],
-            "rt": 86,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt0120663",
-            "watchedEmoji": "👍👍",
-            "title": "Eyes Wide Shut",
-            "year": "1999",
-            "watchedAt": "12/09/25",
-            "genres": [
-                "Drama",
-                "Mystery",
-                "Thriller"
-            ],
-            "imdbRating": 7.5,
-            "id": "tmdb345",
-            "overview": "After Dr. Bill Harford's wife, Alice, admits to having sexual fantasies about a man she met, Bill becomes obsessed with having a sexual encounter. He discovers an underground sexual group and attends one of their meetings -- and quickly discovers that he is in over his head.",
-            "type": "movie",
-            "cineselectRating": 84,
-            "watchedBy": "ss",
-            "cast": [
-                "Tom Cruise",
-                "Nicole Kidman",
-                "Todd Field",
-                "Sydney Pollack",
-                "Marie Richardson",
-                "Rade Šerbedžija",
-                "Vinessa Shaw",
-                "Alan Cumming",
-                "Sky du Mont"
-            ],
-            "directors": [
-                "Stanley Kubrick",
-                "Rhun Francis",
-                "Becky Hunt",
-                "Brian W. Cook",
-                "Adrian Toynton",
-                "Annie Simpson"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/knEIz1eNGl5MQDbrEAVWA7iRqF9.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "watchedBy": "ss",
-                    "text": "İzledim ama tekrar izlemeye  değer unuttum",
-                    "date": "07/09/25"
-                },
-                {
-                    "watchedBy": "ss",
-                    "text": "José Saramago Körlük geldi aklıma.. insan görülmediğinde veya maske taktığında medeni kalabilir mi? N.Kidman,Tom Crusie  ne kadar gençmiş 9 evliymişler ,2 yıl daha kalmışlar 400gün çekimler sürmüş çok yorucuymuş bu filmde olmak",
-                    "date": "09/09/25"
-                }
-            ],
-            "writers": [
-                "Stanley Kubrick",
-                "Frederic Raphael",
-                "Arthur Schnitzler"
-            ],
-            "rt": 76,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt0139809",
-            "watchedEmoji": "👍👍",
-            "title": "The Thirteenth Floor",
-            "year": "1999",
-            "rt": 28,
-            "genres": [
-                "Mystery",
-                "Sci-Fi",
-                "Thriller",
-                "Science Fiction"
-            ],
-            "imdbRating": 7.0,
-            "id": "tmdb1090",
-            "overview": "In Los Angeles, a wealthy man, known as Mr. Fuller, discovers a shocking secret about the world he lives in. Fearing for his life, he leaves a desperate message for a friend of his in the most unexpected place.",
-            "type": "movie",
-            "cineselectRating": 82,
-            "watchedBy": "ss",
-            "cast": [
-                "Craig Bierko",
-                "Gretchen Mol",
-                "Armin Mueller-Stahl",
-                "Vincent D'Onofrio",
-                "Dennis Haysbert",
-                "Steven Schub",
-                "Jeremy Roberts",
-                "Rif Hutton",
-                "Leon Rippy"
-            ],
-            "directors": [
-                "Josef Rusnak",
-                "Kim Berner",
-                "Kim H. Winther",
-                "Lars P. Winther"
-            ],
-            "poster": "https://image.tmdb.org/t/p/w500/7oaie3ZBc9UuWZLF24crro1pone.jpg",
-            "comments": [
-                {
-                    "date": "07/09/25",
-                    "text": "test yorum4",
-                    "watchedBy": "ss"
-                },
-                {
-                    "date": "06/09/25",
-                    "text": "matrix ile aynı yıl çevrilen benzer üç flim olduğunu chatgptden örğneince izledimaa",
-                    "watchedBy": "ss"
-                }
-            ],
-            "writers": [
-                "Daniel F. Galouye",
-                "Josef Rusnak",
-                "Ravel Centeno-Rodriguez"
-            ],
-            "watchedAt": "05/09/25",
-            "status": "watched"
-        },
-        {
-            "imdb": "tt0086979",
-            "watchedEmoji": "👍",
-            "title": "Blood Simple",
-            "year": "1984",
-            "watchedAt": "05/09/25",
-            "genres": [
-                "Crime",
-                "Drama",
-                "Thriller"
-            ],
-            "imdbRating": 7.5,
-            "id": "tmdb11368",
-            "overview": "The owner of a seedy small-town Texas bar discovers that one of his employees is having an affair with his wife. A chaotic chain of misunderstandings, lies and mischief ensues after he devises a plot to have them murdered.",
-            "type": "movie",
-            "cineselectRating": 79,
-            "watchedBy": "ss",
-            "cast": [
-                "John Getz",
-                "Frances McDormand",
-                "Dan Hedaya",
-                "Samm-Art Williams",
-                "M. Emmet Walsh",
-                "Deborah Neumann",
-                "Raquel Gavia",
-                "Van Brooks",
-                "Señor Marco"
-            ],
-            "directors": [
-                "Joel Coen",
-                "Ethan Coen",
-                "Shannon Wood",
-                "Steve Love",
-                "Deborah Reinisch",
-                "Andreas Laven"
-            ],
-            "poster": "https://image.tmdb.org/t/p/w500/svU6pu4lfHn0T5BVZchVxL58HB5.jpg",
-            "comments": [
-                {
-                    "watchedBy": "ss",
-                    "text": "coen kardeşler ,kara mizah karakterlerinin ilk izlerini taşıyan güzel bir filmdi",
-                    "date": "06 Eylül 2025 Cumartesi"
-                }
-            ],
-            "writers": [
-                "Joel Coen",
-                "Ethan Coen"
-            ],
-            "rt": 94,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt0477348",
-            "watchedEmoji": "👍👍",
-            "title": "No Country for Old Men",
-            "year": "2007",
-            "watchedAt": "05/09/25",
-            "genres": [
-                "Crime",
-                "Drama",
-                "Thriller",
-                "Western"
-            ],
-            "imdbRating": 8.2,
-            "id": "tmdb6977",
-            "overview": "Llewelyn Moss stumbles upon dead bodies, $2 million and a hoard of heroin in a Texas desert, but methodical killer Anton Chigurh comes looking for it, with local sheriff Ed Tom Bell hot on his trail. The roles of prey and predator blur as the violent pursuit of money and justice collide.",
-            "type": "movie",
-            "cineselectRating": 85,
-            "watchedBy": "ss",
-            "cast": [
-                "Tommy Lee Jones",
-                "Javier Bardem",
-                "Josh Brolin",
-                "Woody Harrelson",
-                "Kelly Macdonald",
-                "Garret Dillahunt",
-                "Tess Harper",
-                "Barry Corbin",
-                "Stephen Root"
-            ],
-            "directors": [
-                "Ethan Coen",
-                "Joel Coen",
-                "Thomas Johnston",
-                "Peter Dress",
-                "Bac DeLorme",
-                "Jery Hewitt",
-                "Betsy Magruder",
-                "Mamie Mitchell"
-            ],
-            "poster": "https://image.tmdb.org/t/p/w500/6d5XOczc226jECq0LIX0siKtgHR.jpg",
-            "comments": [
-                {
-                    "watchedBy": "ss",
-                    "text": "Coen kardeşlerin bir başyapıtı tekrar tekrar izlenecek bir film çok beğendim",
-                    "date": "06 Eylül 2025 Cumartesi"
-                },
-                {
-                    "watchedBy": "ss",
-                    "text": "nasıl bugüne kadar izlememişim anlamadım",
-                    "date": "06 Eylül 2025 Cumartesi"
-                }
-            ],
-            "writers": [
-                "Joel Coen",
-                "Ethan Coen",
-                "Cormac McCarthy",
-                "Narges Takesh"
-            ],
-            "rt": 93,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt0070735",
-            "watchedEmoji": "👍👍",
-            "title": "The Sting",
-            "year": "1973",
-            "watchedAt": "05/09/25",
-            "genres": [
-                "Comedy",
-                "Crime",
-                "Drama"
-            ],
-            "imdbRating": 8.3,
-            "id": "tmdb9277",
-            "overview": "A novice con man teams up with an acknowledged master to avenge the murder of a mutual friend by pulling off the ultimate big con and swindling a fortune from a big-time mobster.",
-            "type": "movie",
-            "cineselectRating": 81,
-            "watchedBy": "ss",
-            "cast": [
-                "Paul Newman",
-                "Robert Redford",
-                "Robert Shaw",
-                "Charles Durning",
-                "Ray Walston",
-                "Eileen Brennan",
-                "Harold Gould",
-                "John Heffernan",
-                "Dana Elcar"
-            ],
-            "directors": [
-                "George Roy Hill",
-                "Charlsie Bryant",
-                "Ray Gosnell Jr.",
-                "Charles Dismukes"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/4VdQopZb0lx13Me3yxE5rUXMGCI.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "date": "17/09/25",
-                    "text": "Harika bir filmdi Hollywood u holywwod yapanlar bunlar işte diyorsun . Robert Redford yaşıyormuş hala dedim izlerken bir hafta sonra öldü ☹️",
-                    "watchedBy": "ss"
-                }
-            ],
-            "writers": [
-                "David S. Ward"
-            ],
-            "rt": 93,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt0053125",
-            "watchedEmoji": "👍👍",
-            "title": "North by Northwest",
-            "year": "1959",
-            "watchedAt": "02/09/25",
-            "genres": [
-                "Adventure",
-                "Drama",
-                "Mystery",
-                "Thriller"
-            ],
-            "imdbRating": 8.3,
-            "id": "tmdb213",
-            "overview": "Advertising man Roger Thornhill is mistaken for a spy, triggering a deadly cross-country chase.",
-            "type": "movie",
-            "cineselectRating": 80,
-            "watchedBy": "öz❤️ss",
-            "cast": [
-                "Cary Grant",
-                "Eva Marie Saint",
-                "James Mason",
-                "Jessie Royce Landis",
-                "Leo G. Carroll",
-                "Josephine Hutchinson",
-                "Philip Ober",
-                "Martin Landau",
-                "Adam Williams"
-            ],
-            "directors": [
-                "Alfred Hitchcock",
-                "Robert Saunders"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/kNOFPQrel9YFCVzI0DF8FnCEpCw.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "watchedBy": "ss",
-                    "text": "başladık ama izleyemedik çünkü dosyalar bozuk kesik kesik",
-                    "date": "07/09/25"
-                }
-            ],
-            "writers": [
-                "Ernest Lehman"
-            ],
-            "rt": 97,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt1210166",
-            "watchedEmoji": "👍",
-            "title": "Moneyball",
-            "year": "2011",
-            "watchedAt": "01/09/25",
-            "genres": [
-                "Biography",
-                "Drama",
-                "Sport"
-            ],
-            "imdbRating": 7.6,
-            "id": "tmdb60308",
-            "overview": "The story of Oakland Athletics general manager Billy Beane's successful attempt to put together a baseball team on a budget, by employing computer-generated analysis to draft his players.",
-            "type": "movie",
-            "cineselectRating": 78,
-            "watchedBy": "ss",
-            "cast": [
-                "Brad Pitt",
-                "Robin Wright",
-                "Jonah Hill",
-                "Philip Seymour Hoffman",
-                "Chris Pratt",
-                "Stephen Bishop",
-                "Reed Diamond",
-                "Brent Jennings",
-                "Ken Medlock"
-            ],
-            "comment": "bu filmi hiç izlemedime şaşırıyorum  hem de gerçek hayat hikayesiymiş — (ss) • 06 Eylül 2025 Cumartesi 08:50",
-            "directors": [
-                "Bennett Miller",
-                "Sharron Reynolds-Enriquez",
-                "Scott Robertson",
-                "Casey Mako",
-                "Courtenay Miles",
-                "Jonas Spaccarotelli",
-                "Brendon Breese"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/4yIQq1e6iOcaZ5rLDG3lZBP3j7a.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "watchedBy": "ss",
-                    "text": "spor müsabakalarının hele hele beyzbol amerikan futbolu gibi filmler çok ilgimi çekmez brad Pitt için izledim amagerçek bir  hikayeymiş ve çok başarılı buldum",
-                    "date": "06/09/25"
-                }
-            ],
-            "writers": [
-                "Steven Zaillian",
-                "Aaron Sorkin",
-                "Stan Chervin",
-                "Brian A. Alexander",
-                "Michael Lewis"
-            ],
-            "rt": 94,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt16311594",
-            "watchedEmoji": "👍",
-            "title": "F1",
-            "year": "2025",
-            "watchedAt": "01/09/25",
-            "genres": [
-                "Action",
-                "Drama",
-                "Sport"
-            ],
-            "imdbRating": 7.9,
-            "id": "tmdb911430",
-            "overview": "Racing legend Sonny Hayes is coaxed out of retirement to lead a struggling Formula 1 team—and mentor a young hotshot driver—while chasing one more chance at glory.",
-            "type": "movie",
-            "cineselectRating": 73,
-            "watchedBy": "ss",
-            "cast": [
-                "Brad Pitt",
-                "Damson Idris",
-                "Javier Bardem",
-                "Kerry Condon",
-                "Tobias Menzies",
-                "Kim Bodnia",
-                "Sarah Niles",
-                "Will Merrick",
-                "Joseph Balderrama"
-            ],
-            "directors": [
-                "Joseph Kosinski",
-                "Toby Hefferman",
-                "Monika Petrillo",
-                "Zoe Morgan",
-                "Adam Kirley",
-                "Donald E G Bentley",
-                "Kailyn Dabkowski",
-                "Lisa Vick",
-                "Gary Powell"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/9PXZIUsSDh4alB80jheWX4fhZmy.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "watchedBy": "ss",
-                    "text": "Brad Pitt bakışlarından yaşı biraz belli oluyor artık yine de karizma ..",
-                    "date": "09/09/25"
-                }
-            ],
-            "writers": [
-                "Joseph Kosinski",
-                "Ehren Kruger"
-            ],
-            "rt": 83,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt0116282",
-            "watchedEmoji": "👍👍👍",
-            "title": "Fargo",
-            "year": "1996",
-            "watchedAt": "28/08/25",
-            "genres": [
-                "Crime",
-                "Drama",
-                "Thriller"
-            ],
-            "imdbRating": 8.1,
-            "id": "tmdb275",
-            "overview": "Jerry, a small-town Minnesota car salesman is bursting at the seams with debt... but he's got a plan. He's going to hire two thugs to kidnap his wife in a scheme to collect a hefty ransom from his wealthy father-in-law. It's going to be a snap and nobody's going to get hurt... until people start dying. Enter Police Chief Marge, a coffee-drinking, parka-wearing - and extremely pregnant - investigator who'll stop at nothing to get her man. And if you think her small-time investigative skills will give the crooks a run for their ransom... you betcha!",
-            "type": "movie",
-            "cineselectRating": 92,
-            "watchedBy": "öz❤️ss",
-            "cast": [
-                "William H. Macy",
-                "Frances McDormand",
-                "Steve Buscemi",
-                "Peter Stormare",
-                "Harve Presnell",
-                "John Carroll Lynch",
-                "Kristin Rudrüd",
-                "Bruce Bohne",
-                "Steve Reevis"
-            ],
-            "directors": [
-                "Joel Coen",
-                "Ethan Coen",
-                "Donald Murphy",
-                "Michelangelo Csaba Bolla",
-                "James Alan Hensz",
-                "Brian O'Kelley",
-                "T. Kukovinski"
-            ],
-            "poster": "https://image.tmdb.org/t/p/w500/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg",
-            "comments": [
-                {
-                    "date": "06 Eylül 2025 Cumartesi",
-                    "text": "daha önce izlemiştik ama hatırlayamadık tekrar izledik bayıldık",
-                    "watchedBy": "öz"
-                }
-            ],
-            "writers": [
-                "Ethan Coen",
-                "Joel Coen"
-            ],
-            "rt": 95,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt0047396",
-            "watchedEmoji": "👍👍",
-            "title": "Rear Window",
-            "year": "1954",
-            "watchedAt": "20/08/25",
-            "genres": [
-                "Drama",
-                "Mystery",
-                "Thriller"
-            ],
-            "imdbRating": 8.5,
-            "id": "tmdb567",
-            "overview": "A wheelchair-bound photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder.",
-            "type": "movie",
-            "cineselectRating": 80,
-            "watchedBy": "öz",
-            "cast": [
-                "James Stewart",
-                "Grace Kelly",
-                "Wendell Corey",
-                "Thelma Ritter",
-                "Raymond Burr",
-                "Judith Evelyn",
-                "Ross Bagdasarian",
-                "Georgine Darcy",
-                "Sara Berner"
-            ],
-            "directors": [
-                "Alfred Hitchcock",
-                "Herbert Coleman"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/ILVF0eJxHMddjxeQhswFtpMtqx.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "watchedBy": "ss",
-                    "text": "özlem izledi ama ben henüz izlemedim",
-                    "date": "06/09/25"
-                }
-            ],
-            "writers": [
-                "John Michael Hayes",
-                "Cornell Woolrich"
-            ],
-            "rt": 99,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt9639470",
-            "watchedEmoji": "👍",
-            "title": "Last Night in Soho",
-            "year": "2021",
-            "rt": 75,
-            "genres": [
-                "Drama",
-                "Horror",
-                "Mystery",
-                "Thriller"
-            ],
-            "imdbRating": 7.0,
-            "id": "tmdb576845",
-            "overview": "A young girl, passionate about fashion design, is mysteriously able to enter the 1960s where she encounters her idol, a dazzling wannabe singer. But 1960s London is not what it seems, and time seems to be falling apart with shady consequences.",
-            "type": "movie",
-            "cineselectRating": 75,
-            "watchedBy": "öz",
-            "cast": [
-                "Thomasin McKenzie",
-                "Anya Taylor-Joy",
-                "Matt Smith",
-                "Rita Tushingham",
-                "Michael Ajao",
-                "Synnøve Karlsen",
-                "Pauline McLynn",
-                "Terence Stamp",
-                "Diana Rigg"
-            ],
-            "directors": [
-                "Edgar Wright",
-                "Jeremy Lovering",
-                "Paul Cathie",
-                "Olivia Fitzroy",
-                "Richard Graysmark",
-                "Paula Casarin"
-            ],
-            "poster": "https://image.tmdb.org/t/p/w500/n1ZRmjlk1BJTY7aASqACfPAaLn2.jpg",
-            "comments": [
-                {
-                    "date": "06 Eylül 2025 Cumartesi",
-                    "text": "şaşırtıcı sonu var",
-                    "watchedBy": "öz"
-                }
-            ],
-            "writers": [
-                "Edgar Wright",
-                "Krysty Wilson-Cairns"
-            ],
-            "watchedAt": "20/08/25",
-            "status": "watched"
-        },
-        {
-            "imdb": "tt0072684",
-            "watchedEmoji": "👍👍",
-            "title": "Barry Lyndon",
-            "year": "1975",
-            "watchedAt": "12/08/25",
-            "genres": [
-                "Adventure",
-                "Drama",
-                "War",
-                "Romance",
-                "History"
-            ],
-            "imdbRating": 8.1,
-            "id": "tmdb3175",
-            "overview": "An Irish rogue uses his cunning and wit to work his way up the social classes of 18th century England, transforming himself from the humble Redmond Barry into the noble Barry Lyndon.",
-            "type": "movie",
-            "cineselectRating": 81,
-            "watchedBy": "ss",
-            "cast": [
-                "Ryan O'Neal",
-                "Marisa Berenson",
-                "Patrick Magee",
-                "Hardy Krüger",
-                "Steven Berkoff",
-                "Gay Hamilton",
-                "Marie Kean",
-                "Diana Körner",
-                "Murray Melvin"
-            ],
-            "directors": [
-                "Stanley Kubrick",
-                "Michael Stevenson",
-                "David Tomblin",
-                "Brian W. Cook"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/x2JQCgLjieWOwvImeGtLmuNgsrq.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "watchedBy": "öz",
-                    "text": "coen kardeşlerin görselliğin çok güzel olduğu ilk filmlerinden sonraki filmlerine ait ipuçları var ama genel olarak görsellik içeren bir flim bir daha izler miyim izlemem...",
-                    "date": "07/09/25"
-                },
-                {
-                    "watchedBy": "ss",
-                    "text": "görsellik harika  ancak coen kardeşlerin kara mizahı henüz vitrine çıkmamış",
-                    "date": "07/09/25"
-                }
-            ],
-            "writers": [
-                "Stanley Kubrick",
-                "William Makepeace Thackeray"
-            ],
-            "rt": 78,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt0062622",
-            "watchedEmoji": "👍👍",
-            "title": "2001: A Space Odyssey",
-            "year": "1968",
-            "watchedAt": "17/07/25",
-            "genres": [
-                "Adventure",
-                "Sci-Fi",
-                "Science Fiction",
-                "Mystery"
-            ],
-            "imdbRating": 8.3,
-            "id": "tmdb62",
-            "overview": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer.",
-            "type": "movie",
-            "cineselectRating": 82,
-            "watchedBy": "ss",
-            "cast": [
-                "Keir Dullea",
-                "Gary Lockwood",
-                "William Sylvester",
-                "Douglas Rain",
-                "Daniel Richter",
-                "Leonard Rossiter",
-                "Margaret Tyzack",
-                "Robert Beatty",
-                "Sean Sullivan"
-            ],
-            "directors": [
-                "Stanley Kubrick",
-                "Derek Cracknell"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "watchedBy": "öz",
-                    "text": "(filmi izlemeden önce) aslında maymun ve kemik sahnesi çok tanıdık, müzikler çok tanıdık ama filmi baştan sona izlemediğimi farkettim kokup kopuk izlemişim . ama 1968 de böyle bir filmin yapıldığına hala inanamıyorum aya bile gitmeden önce",
-                    "date": "06/09/25"
-                }
-            ],
-            "writers": [
-                "Stanley Kubrick",
-                "Arthur C. Clarke"
-            ],
-            "rt": 90,
-            "status": "watched"
+          "text": "Özlem'le izledik, ikimiz de çok beğendik. Favori hikâye düğün (Hasta que la muerte nos separe): en bomba, rahatsız edici, süper final. Fargo tarzı tesadüflerden kurulan dünyalar en sevdiğim damar.",
+          "watchedBy": "ss",
+          "date": "11/12/26",
+          "kimle": "Özlem",
+          "kaynak": "Sky JANUS 2026-12-11_10-27_chatgpt_SOS_wild-tales-film-dna",
+          "puan": "10/10",
+          "tepki": "👍👍👍"
         }
-    ],
-    "series": [
+      ],
+      "cineselectRating": 150
+    },
+    {
+      "watchedEmoji": "😐",
+      "watchedAt": "12/11/25",
+      "title": "TRON: Legacy",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi",
+        "Science Fiction"
+      ],
+      "year": "2010",
+      "imdb": "tt1104001",
+      "overview": "Sam Flynn, the tech-savvy and daring son of Kevin Flynn, investigates his father's disappearance and is pulled into The Grid. With the help of a mysterious program named Quorra, Sam quests to stop evil dictator Clu from crossing into the real world.",
+      "id": "tmdb20526",
+      "imdbRating": 6.8,
+      "type": "movie",
+      "cineselectRating": 147,
+      "watchedBy": "ss",
+      "cast": [
+        "Jeff Bridges",
+        "Garrett Hedlund",
+        "Olivia Wilde",
+        "Bruce Boxleitner",
+        "James Frain",
+        "Beau Garrett",
+        "Michael Sheen",
+        "Serinda Swan",
+        "Yaya DaCosta"
+      ],
+      "directors": [
+        "Joseph Kosinski",
+        "Pete Whyte",
+        "Bruce Franklin",
+        "David Klohn",
+        "Portia Tickell",
+        "Elspeth Grafton",
+        "Shaun Moskie"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/vuifSABRpSnxCAOxEnWpNbZSXpp.jpg",
+      "blacklistedAt": null,
+      "writers": [
+        "Edward Kitsis",
+        "Adam Horowitz",
+        "Brian Klugman",
+        "Bonnie MacBird",
+        "Steven Lisberger",
+        "Lee Sternthal"
+      ],
+      "rt": 51,
+      "status": "watched"
+    },
+    {
+      "watchedEmoji": "😐",
+      "watchedAt": "12/11/25",
+      "title": "TRON: Ares",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi",
+        "Science Fiction"
+      ],
+      "year": "2025",
+      "imdb": "tt6604188",
+      "overview": "A highly sophisticated Program called Ares is sent from the digital world into the real world on a dangerous mission, marking humankind's first encounter with A.I. beings.",
+      "id": "tmdb533533",
+      "imdbRating": 6.7,
+      "type": "movie",
+      "cineselectRating": 147,
+      "watchedBy": "ss",
+      "cast": [
+        "Evan Peters",
+        "Jeff Bridges",
+        "Jared Leto",
+        "Greta Lee",
+        "Gillian Anderson",
+        "Jodie Turner-Smith",
+        "Hasan Minhaj",
+        "Arturo Castro",
+        "Cameron Monaghan"
+      ],
+      "directors": [
+        "Joachim Rønning",
+        "Donald Sparks",
+        "Tom Struthers",
+        "Scott Rogers",
+        "Chelsea Colquhoun"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/chpWmskl3aKm1aTZqUHRCtviwPy.jpg",
+      "blacklistedAt": null,
+      "writers": [
+        "Jesse Wigutow",
+        "David DiGilio",
+        "Steven Lisberger",
+        "Bonnie MacBird"
+      ],
+      "rt": 53,
+      "status": "watched"
+    },
+    {
+      "watchedEmoji": "😐",
+      "watchedAt": "12/11/25",
+      "title": "Tron",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi",
+        "Science Fiction"
+      ],
+      "year": "1982",
+      "imdb": "tt0084827",
+      "overview": "When brilliant video game maker Flynn hacks the mainframe of his ex-employer, he is beamed inside an astonishing digital world...And becomes part of the very game he is designing. In his mission through cyberspace, Flynn matches wits with a maniacal Master Control Program and teams up with Tron, a security measure created to bring balance to the digital environment.",
+      "id": "tmdb97",
+      "imdbRating": 6.7,
+      "type": "movie",
+      "cineselectRating": 147,
+      "watchedBy": "ss",
+      "cast": [
+        "Jeff Bridges",
+        "Bruce Boxleitner",
+        "David Warner",
+        "Cindy Morgan",
+        "Barnard Hughes",
+        "Dan Shor",
+        "Peter Jurasik",
+        "Tony Stephano",
+        "Craig Chudy"
+      ],
+      "directors": [
+        "Steven Lisberger"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/zwSFEczP7AzqugAHHIX3zHniT0t.jpg",
+      "blacklistedAt": null,
+      "writers": [
+        "Steven Lisberger",
+        "Bonnie MacBird"
+      ],
+      "rt": 60,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt1186830",
+      "watchedEmoji": null,
+      "title": "Agora",
+      "year": "2009",
+      "genres": [
+        "Adventure",
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "rt": 56,
+      "imdbRating": 7.1,
+      "id": "tmdb26428",
+      "overview": "A historical drama set in Roman Egypt, concerning philosopher Hypatia of Alexandria and her relationship with her slave Davus, who is torn between his love for her and the possibility of gaining his freedom by joining the rising tide of Christianity.",
+      "type": "movie",
+      "cineselectRating": 149,
+      "watchedBy": "öz❤️ss",
+      "cast": [
+        "Rachel Weisz",
+        "Max Minghella",
+        "Oscar Isaac",
+        "Ashraf Barhom",
+        "Michael Lonsdale",
+        "Rupert Evans",
+        "Homayoun Ershadi",
+        "Sami Samir",
+        "Richard Durden"
+      ],
+      "directors": [
+        "Alejandro Amenábar",
+        "Carmen Soriano"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/1xsFa6I5vDd2UI1AJ1tsW7BUChv.jpg",
+      "blacklistedAt": null,
+      "comments": [
         {
-            "watchedEmoji": "😐",
-            "watchedAt": "12/11/25",
-            "title": "Amsterdam Empire",
-            "genres": [
-                "Crime",
-                "Drama"
-            ],
-            "year": "2025",
-            "imdb": "tt31835154",
-            "overview": "When Jack's affair comes to light, his wife Betty hatches a bitter plan to strip him of the thing he loves most: The Jackal, his coffeeshop empire.",
-            "id": "tmdb249586",
-            "imdbRating": 0.0,
-            "type": "show",
-            "cineselectRating": 71,
-            "watchedBy": "ss",
-            "cast": [
-                "Famke Janssen",
-                "Elise Schaap",
-                "Jade Olieberg",
-                "Jacob Derwig",
-                "Jesse Mensah",
-                "Yannick van de Velde"
-            ],
-            "directors": [
-                "Tom Willemse",
-                "Pieter Walther Boer",
-                "Lars Zijm",
-                "Kevin Van Roy",
-                "Marijke Driessen",
-                "Lisa Barnard",
-                "Noortje Gerestein"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/bssBGroBgZCHmn4jbbTmttt7VEq.jpg",
-            "blacklistedAt": null,
-            "writers": [
-                "Piet Matthys",
-                "Nico Moolenaar",
-                "Bart Uytdenhouwen"
-            ],
-            "rt": 0,
-            "status": "watched"
-        },
-        {
-            "imdb": "",
-            "watchedEmoji": "😐",
-            "title": "Monster: The Ed Gein Story",
-            "year": "2025",
-            "genres": [
-                "Drama",
-                "Crime"
-            ],
-            "watchedAt": "11/10/25",
-            "imdbRating": 0.0,
-            "id": "tmdb286801",
-            "overview": "The shocking true-life tale of Ed Gein, the infamous murderer and grave robber who inspired many of Hollywood's most iconic on-screen killers.",
-            "type": "show",
-            "cineselectRating": 91,
-            "watchedBy": "öz❤️ss",
-            "cast": [
-                "Charlie Hunnam",
-                "Laurie Metcalf",
-                "Tom Hollander",
-                "Olivia Williams",
-                "Suzanna Son",
-                "Vicky Krieps",
-                "Lesley Manville",
-                "Joey Pollari",
-                "Charlie Hall"
-            ],
-            "directors": [],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/iDHzRALtZCzHVmx7uyjTTKvMAPB.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "date": "11/10/25",
-                    "text": "Sapıklık cinayet delilik şizofreni gerçek hikaye tam bizlik 🙂",
-                    "watchedBy": "öz❤️ss"
-                }
-            ],
-            "writers": [
-                "Ian Brennan"
-            ],
-            "rt": 0,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt2401256",
-            "watchedEmoji": "👍",
-            "title": "The Night Of",
-            "year": "2016",
-            "watchedAt": "28/09/25",
-            "genres": [
-                "Crime",
-                "Drama",
-                "Mystery"
-            ],
-            "imdbRating": 8.4,
-            "id": "tmdb66276",
-            "overview": "After a night of partying with a female stranger, a man wakes up to find her stabbed to death and is charged with her murder.",
-            "type": "show",
-            "cineselectRating": 74,
-            "watchedBy": "öz❤️ss",
-            "cast": [
-                "Riz Ahmed",
-                "John Turturro",
-                "Bill Camp",
-                "Payman Maadi",
-                "Jeannie Berlin",
-                "Poorna Jagannathan",
-                "Michael Kenneth Williams",
-                "Sofia Black-D'Elia"
-            ],
-            "directors": [],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/q13XJHdnsmxQL9rXRcnNDrZGHjO.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "watchedBy": "öz❤️ss",
-                    "text": "Özlem dün başlamış dakika 27 de  filmin gidişini beğenip beni beklemiş şu an dakika 45 filan çok iyi gidiyor",
-                    "date": "17/09/25"
-                },
-                {
-                    "watchedBy": "öz❤️ss",
-                    "text": "Erkan önerdi",
-                    "date": "23/09/25"
-                }
-            ],
-            "writers": [
-                "Richard Price",
-                "Steven Zaillian"
-            ],
-            "rt": 0,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt23055142",
-            "watchedEmoji": "😐",
-            "title": "Black Rabbit",
-            "year": "2025",
-            "rt": 0,
-            "genres": [
-                "Crime",
-                "Drama",
-                "Mystery"
-            ],
-            "imdbRating": 7.1,
-            "id": "tmdb249039",
-            "overview": "A rising-star restaurateur is forced into New York's criminal underworld when his chaotic brother returns to town with loan sharks on his trail.",
-            "type": "show",
-            "cineselectRating": 82,
-            "watchedBy": "öz❤️ss",
-            "cast": [
-                "Jude Law",
-                "Jason Bateman",
-                "Cleopatra Coleman",
-                "Chris Coy",
-                "Troy Kotsur",
-                "Abbey Lee",
-                "Odessa Young",
-                "Robin de Jesús"
-            ],
-            "directors": [],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/4e9CraVtGY00jLP2YGwsuEtaIjR.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "watchedBy": "ss",
-                    "text": "Jude law",
-                    "date": "20/09/25"
-                },
-                {
-                    "watchedBy": "öz❤️ss",
-                    "text": "Jason Bateman(ozark) , Jude law oynuyor nefes kesici başladı",
-                    "date": "20/09/25"
-                },
-                {
-                    "watchedBy": "ss",
-                    "text": "Özem sıkıldı be beğendim güzel gidiyor bölüm 3",
-                    "date": "21/09/25"
-                },
-                {
-                    "watchedBy": "ss",
-                    "text": "Son bölümdeyim çok iyi miş dizi bb Fargo dan sonra Ozark paralelinde rating li iyi dizi yapmışlar",
-                    "date": "23/09/25"
-                }
-            ],
-            "writers": [
-                "Zach Baylin",
-                "Kate Susman"
-            ],
-            "watchedAt": "20/09/25",
-            "status": "watched"
-        },
-        {
-            "imdb": "tt13623632",
-            "watchedEmoji": null,
-            "title": "Alien: Earth",
-            "year": "2025",
-            "watchedAt": "07/09/25",
-            "genres": [
-                "Horror",
-                "Sci-Fi",
-                "Thriller",
-                "Sci-Fi & Fantasy",
-                "Drama"
-            ],
-            "imdbRating": 0.0,
-            "id": "tmdb157239",
-            "overview": "When the mysterious deep space research vessel USCSS Maginot crash-lands on Earth, Wendy and a ragtag group of tactical soldiers make a fateful discovery that puts them face-to-face with the planet's greatest threat.",
-            "type": "show",
-            "cineselectRating": 85,
-            "watchedBy": "öz❤️ss",
-            "cast": [
-                "Sydney Chandler",
-                "Alex Lawther",
-                "Essie Davis",
-                "Samuel Blenkin",
-                "Babou Ceesay",
-                "Adarsh Gourav",
-                "Erana James",
-                "Lily Newmark",
-                "Jonathan Ajayi"
-            ],
-            "comment": "Coen kardeşlerin olduğunu duyunca şaşırdım Fargo dizisi ile bu dizinin aynı yönetmenler tarafından yapıldığını görmek şaşırtıcı — (ss) • 06 Eylül 2025 Cumartesi 08:47",
-            "directors": [],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/yueXS3q8BtoWekcHOATFHicLl3e.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "date": "06/09/25",
-                    "text": "Çok iyi",
-                    "watchedBy": "ss"
-                },
-                {
-                    "date": "12/09/25",
-                    "text": "Coen kardeşlerin üvey kardeşi;)Noah Hawley'in bu seri nin arkasında  olduğunu öğrenince  zaten  bilmeden başlamıştım  sonra daha da sarıldım.Her hafta yeni bölüm çıkıyor",
-                    "watchedBy": "ss"
-                },
-                {
-                    "date": "02/10/25",
-                    "text": "sezon sonu 8nci bölüm de güzel di genel olarak güzel di",
-                    "watchedBy": "ss"
-                }
-            ],
-            "writers": [
-                "Noah Hawley",
-                "Dan O'Bannon",
-                "Ronald Shusett"
-            ],
-            "rt": 0,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt15676170",
-            "watchedEmoji": "😐",
-            "title": "Atatürk 1881-1919",
-            "year": "2024",
-            "watchedAt": "07/09/25",
-            "genres": [
-                "Biography",
-                "Drama",
-                "History",
-                "War & Politics",
-                "Documentary"
-            ],
-            "imdbRating": 8.8,
-            "id": "tmdb276344",
-            "overview": "The early life story of Veteran Mustafa Kemal Atatürk, the founding father of the Republic of Turkey and its first President, supreme commander of Turkish War of Independence, and revolutionary statesman.",
-            "type": "show",
-            "cineselectRating": 100,
-            "watchedBy": "ss",
-            "cast": [
-                "Aras Bulut Iynemli",
-                "Sarp Akkaya",
-                "Esra Bilgiç",
-                "Songül Öden",
-                "Mehmet Günsür"
-            ],
-            "directors": [
-                "Mehmet Ada Öztekin"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/1ycSNEDArSiapTHdiamVrYzQFt4.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "date": "07/09/25",
-                    "text": "görki çok beğenmiş sabah mesajıyla bizi uyandırdı biz de izleyelim dedik :)=",
-                    "watchedBy": "öz❤️ss"
-                }
-            ],
-            "writers": [],
-            "rt": 0,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt2802850",
-            "watchedEmoji": "😐",
-            "title": "Fargo",
-            "year": "2014",
-            "watchedAt": "07/09/25",
-            "genres": [
-                "Crime",
-                "Drama",
-                "Thriller"
-            ],
-            "imdbRating": 8.8,
-            "id": "tmdb60622",
-            "overview": "A close-knit anthology series dealing with stories involving malice, violence and murder based in and around Minnesota.",
-            "type": "show",
-            "cineselectRating": 93,
-            "watchedBy": "ss",
-            "cast": [
-                "Billy Bob Thornton",
-                "Martin Freeman",
-                "Allison Tolman",
-                "Juno Temple",
-                "Jennifer Jason Leigh",
-                "David Rysdahl",
-                "Joe Keery",
-                "Lamorne Morris",
-                "Richa Shukla Moorjani"
-            ],
-            "directors": [
-                "Sandi Cameron"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/6U9CPeD8obHzweikFhiLhpc7YBT.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "date": "12/09/25",
-                    "text": "Noah Hawley 'indizisi bu ama coen kardeşlerin tüm karakteri burada . kara mizah müthiş",
-                    "watchedBy": "ss"
-                },
-                {
-                    "date": "07/09/25",
-                    "text": "coenler'i Fargo ile tanıdım no country of old men ile anladım ,blood simple ile emin oldum ve Fargo dizisiyle onların takipçisi Noah Hawley'i  çok sevdim :)",
-                    "watchedBy": "ss"
-                },
-                {
-                    "date": "11/09/25",
-                    "text": "Şu an 2nci sezon ortalarına geldik .evet evet bende bu dizi artık bb den sonra 2 numara . Bb bu diziden sonra çekilmiş 🙈",
-                    "watchedBy": "ss"
-                }
-            ],
-            "writers": [
-                "Noah Hawley"
-            ],
-            "rt": 0,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt0773262",
-            "watchedEmoji": "👍👍",
-            "title": "Dexter",
-            "year": "2006",
-            "watchedAt": "18/06/25",
-            "genres": [
-                "Crime",
-                "Drama",
-                "Mystery"
-            ],
-            "imdbRating": 8.6,
-            "id": "tmdb1405",
-            "overview": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice.",
-            "type": "show",
-            "cineselectRating": 85,
-            "watchedBy": "öz",
-            "cast": [
-                "Michael C. Hall",
-                "Jennifer Carpenter",
-                "David Zayas",
-                "Geoff Pierson",
-                "James Remar",
-                "Aimee Garcia",
-                "Desmond Harrington",
-                "C.S. Lee"
-            ],
-            "directors": [],
-            "poster": "https://image.tmdb.org/t/p/w500/q8dWfc4JwQuv3HayIZeO84jAXED.jpg",
-            "comments": [
-                {
-                    "watchedBy": "öz",
-                    "text": "yaratıcı",
-                    "date": "06 Eylül 2025 Cumartesi"
-                }
-            ],
-            "writers": [
-                "James Manos Jr.",
-                "Jeff Lindsay"
-            ],
-            "rt": 0,
-            "status": "watched"
-        },
-        {
-            "imdb": "tt5197860",
-            "watchedEmoji": "😐",
-            "title": "Tabula Rasa",
-            "year": "2017",
-            "watchedAt": "01/05/25",
-            "genres": [
-                "Drama",
-                "Horror",
-                "Thriller",
-                "Mystery"
-            ],
-            "imdbRating": 7.9,
-            "id": "tmdb74764",
-            "overview": "A psychological thriller about Mie, a young woman with amnesia who is locked up in a secure psychiatric hospital. Mie is visited by Detective Inspector Wolkers who claims she was the last person seen with the vanished Thomas Spectre. As a witness and prime suspect, she appears to be the sole key to this mysterious disappearance. In order to solve the puzzle and find Thomas, Mie has to reconstruct her lost memories and find her way back through the dark labyrinth of her recent past.",
-            "type": "show",
-            "cineselectRating": 73,
-            "watchedBy": "öz",
-            "cast": [
-                "Veerle Baetens",
-                "Stijn Van Opstal",
-                "Jeroen Perceval",
-                "Gene Bervoets",
-                "Natali Broods",
-                "Cécile Enthoven",
-                "Hilde Van Mieghem",
-                "Peter van den Begin",
-                "Lynn Van Royen"
-            ],
-            "directors": [
-                "Kaat Beels",
-                "Jonas Govaerts"
-            ],
-            "blacklistedBy": null,
-            "poster": "https://image.tmdb.org/t/p/w500/A8LZI3pv0VgXsfad9AFDtv6ZTJC.jpg",
-            "blacklistedAt": null,
-            "comments": [
-                {
-                    "date": "07/09/25",
-                    "text": "ben beğendim,elif'e de önerdim",
-                    "watchedBy": "öz"
-                }
-            ],
-            "writers": [
-                "Veerle Baetens",
-                "Malin-Sarah Gozin",
-                "Christophe Dirickx"
-            ],
-            "rt": 0,
-            "status": "watched"
+          "watchedBy": "öz",
+          "text": "izledik bunu ama Görkem de izlesin",
+          "date": "04/11/25"
         }
-    ]
+      ],
+      "writers": [
+        "Alejandro Amenábar",
+        "Mateo Gil"
+      ],
+      "watchedAt": "04/11/25",
+      "status": "watched"
+    },
+    {
+      "imdb": "tt0496634",
+      "watchedEmoji": "😐",
+      "title": "The Countess",
+      "year": "2009",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History",
+        "Thriller",
+        "Mystery",
+        "Horror"
+      ],
+      "rt": 0,
+      "imdbRating": 6.2,
+      "id": "tmdb8316",
+      "overview": "Kingdom of Hungary, 17th century. As she gets older, powerful Countess Erzsébet Báthory (1560-1614), blinded by the passion that she feels for a younger man, succumbs to the mad delusion that blood will keep her young and beautiful forever.",
+      "type": "movie",
+      "cineselectRating": 149,
+      "watchedBy": "öz❤️ss",
+      "cast": [
+        "Julie Delpy",
+        "Daniel Brühl",
+        "William Hurt",
+        "Anamaria Marinca",
+        "Maria Simon",
+        "Sebastian Blomberg",
+        "Adriana Altaras",
+        "Charly Hübner",
+        "Andy Gätjen"
+      ],
+      "directors": [
+        "Julie Delpy",
+        "Thorne Mutert",
+        "Scott Kirby",
+        "Caroline Veyssière"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/nnksbKPiwDZS5x9O64OU94hJ15g.jpg",
+      "blacklistedAt": null,
+      "writers": [
+        "Julie Delpy"
+      ],
+      "watchedAt": "04/11/25",
+      "status": "watched"
+    },
+    {
+      "watchedEmoji": "😐",
+      "rt": 0,
+      "title": "Something the Lord Made",
+      "genres": [
+        "Biography",
+        "Drama",
+        "TV Movie"
+      ],
+      "year": "2004",
+      "imdb": "tt0386792",
+      "imdbRating": 8.1,
+      "id": "tmdb20544",
+      "overview": "A dramatization of the relationship between heart surgery pioneers Alfred Blalock and Vivien Thomas.",
+      "type": "movie",
+      "cineselectRating": 71,
+      "watchedBy": "öz❤️ss",
+      "cast": [
+        "Cliff McMullen",
+        "Yasiin Bey",
+        "Luray Cooper",
+        "Alan Rickman",
+        "Kyra Sedgwick",
+        "Gabrielle Union",
+        "Merritt Wever",
+        "Charles S. Dutton",
+        "Mary Stuart Masterson"
+      ],
+      "directors": [
+        "Joseph Sargent"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/lk2wEO6Rt3mnZmfRTu8wvYiGPmp.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "watchedBy": "öz",
+          "text": "Gerçek hayat hikayesiymiş dr.thomas ‘ın büstü var Hopkins üniversitesinde",
+          "date": "20/10/25"
+        }
+      ],
+      "writers": [
+        "Peter Silverman",
+        "Robert Caswell"
+      ],
+      "watchedAt": "20/10/25",
+      "status": "watched"
+    },
+    {
+      "watchedEmoji": null,
+      "imdb": "tt0109579",
+      "title": "Death and the Maiden",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "year": 1994,
+      "rt": 82,
+      "overview": "A political activist is convinced that her guest is a man who once tortured her for the government.",
+      "id": "10531",
+      "imdbRating": 7.2,
+      "type": "movie",
+      "cineselectRating": 71,
+      "watchedBy": "ss",
+      "cast": [
+        "Sigourney Weaver",
+        "Ben Kingsley",
+        "Stuart Wilson",
+        "Krystia Mova",
+        "Jonathan Vega",
+        "Rodolphe Vega",
+        "Gilberto Cortés",
+        "Jorge Cruz",
+        "Carlos Moreno"
+      ],
+      "directors": [
+        "Roman Polanski",
+        "Sylvette Baudrot"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/hlUXQ2aEuYDEE0ok7DORE4uffjl.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "watchedBy": "ss",
+          "text": "bir baş yapıt değil ama  sürükleyici ve Sigourney Weaver için izlenir",
+          "date": "12/10/25"
+        }
+      ],
+      "writers": [
+        "Ariel Dorfman",
+        "Rafael Yglesias"
+      ],
+      "watchedAt": "12/10/25",
+      "status": "watched"
+    },
+    {
+      "imdb": "tt0209144",
+      "watchedEmoji": "😐",
+      "title": "Memento",
+      "year": "2000",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "rt": 94,
+      "overview": "Leonard Shelby is tracking down the man who raped and murdered his wife. The difficulty of locating his wife's killer, however, is compounded by the fact that he suffers from a rare, untreatable form of short-term memory loss. Although he can recall details of life before his accident, Leonard cannot remember what happened fifteen minutes ago, where he's going, or why.",
+      "id": "tmdb77",
+      "imdbRating": 8.4,
+      "type": "movie",
+      "cineselectRating": 145,
+      "watchedBy": "ss",
+      "cast": [
+        "Guy Pearce",
+        "Carrie-Anne Moss",
+        "Joe Pantoliano",
+        "Mark Boone Junior",
+        "Russ Fega",
+        "Jorja Fox",
+        "Stephen Tobolowsky",
+        "Harriet Sansom Harris",
+        "Thomas Lennon"
+      ],
+      "directors": [
+        "Christopher Nolan",
+        "Steve Gehrke",
+        "Chris Edmonds"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/fKTPH2WvH8nHTXeBYBVhawtRqtR.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "watchedBy": "ss",
+          "text": "İkinci kez izledim neyin yakan Nolan filmi",
+          "date": "06/10/25"
+        }
+      ],
+      "writers": [
+        "Christopher Nolan",
+        "Jonathan Nolan"
+      ],
+      "watchedAt": "06/10/25",
+      "status": "watched"
+    },
+    {
+      "imdb": "tt0980970",
+      "watchedAt": "05/10/25",
+      "title": "The Chronicles of Narnia: The Voyage of the Dawn Treader",
+      "year": "2010",
+      "genres": [
+        "Adventure",
+        "Family",
+        "Fantasy"
+      ],
+      "watchedEmoji": "😐",
+      "imdbRating": 6.3,
+      "id": "tmdb10140",
+      "overview": "This time around Edmund and Lucy Pevensie, along with their pesky cousin Eustace Scrubb find themselves swallowed into a painting and on to a fantastic Narnian ship headed for the very edges of the world.",
+      "type": "movie",
+      "cineselectRating": 73,
+      "watchedBy": "s❤️d",
+      "cast": [
+        "Ben Barnes",
+        "Skandar Keynes",
+        "Georgie Henley",
+        "Will Poulter",
+        "Anna Popplewell",
+        "Tilda Swinton",
+        "William Moseley",
+        "Simon Pegg",
+        "Liam Neeson"
+      ],
+      "directors": [
+        "Michael Apted",
+        "Deborah Antoniou",
+        "Bish Bishop",
+        "David Cain",
+        "Breeze Callahan",
+        "Brendan Campbell",
+        "Erin Lander",
+        "John Mahaffie",
+        "Stuart Morrice",
+        "Jaesung Oh",
+        "Jeff Okabayashi",
+        "Matt Schulman",
+        "Greg Spiller",
+        "Jo Suna",
+        "Joshua Watkins",
+        "Peter McLennan",
+        "Victoria Sullivan"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/pP27zlm9yeKrCeDZLFLP2HKELot.jpg",
+      "blacklistedAt": null,
+      "writers": [
+        "Christopher Markus",
+        "Stephen McFeely",
+        "Michael Petroni",
+        "C. S. Lewis"
+      ],
+      "rt": 50,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt0780516",
+      "watchedEmoji": "😐",
+      "title": "Flawless",
+      "year": "2007",
+      "rt": 56,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "overview": "A female executive and a night janitor conspire to commit a daring diamond heist from their mutual employer, The London Diamond Corporation.",
+      "id": "tmdb13195",
+      "imdbRating": 6.7,
+      "type": "movie",
+      "cineselectRating": 75,
+      "watchedBy": "öz❤️ss",
+      "cast": [
+        "Demi Moore",
+        "Michael Caine",
+        "Lambert Wilson",
+        "Nathaniel Parker",
+        "Shaughan Seymour",
+        "Nicholas Jones",
+        "Joss Ackland",
+        "Silas Carson",
+        "Derren Nesbitt"
+      ],
+      "directors": [
+        "Michael Radford"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/qENzVKfdyNBAwShcS0YhWeJe34M.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "date": "05/10/25",
+          "text": "çok başarılı bulduk filmi eski bir film ama izlememişiz harikaydı",
+          "watchedBy": "öz❤️ss"
+        }
+      ],
+      "writers": [
+        "Edward Anderson"
+      ],
+      "watchedAt": "05/10/25",
+      "status": "watched"
+    },
+    {
+      "imdb": "tt26238710",
+      "watchedEmoji": "👍",
+      "title": "Sketch",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "year": "2025",
+      "rt": 94,
+      "imdbRating": 7.2,
+      "id": "tmdb1319969",
+      "overview": "When a young girl’s sketchbook falls into a strange pond, her drawings come to life—chaotic, real, and on the loose. As the town descends into chaos, her family must reunite and stop the monsters they never meant to unleash.",
+      "type": "movie",
+      "cineselectRating": 73,
+      "watchedBy": "s❤️d",
+      "cast": [
+        "Tony Hale",
+        "D'Arcy Carden",
+        "Bianca Belle",
+        "Kue Lawrence",
+        "Kalon Cox",
+        "Jaxen Kenner",
+        "Genesis Rose Brown",
+        "Randa Newman",
+        "Allie McCulloch"
+      ],
+      "directors": [
+        "Seth Worley"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/sxiDj3dTgZuCPkx30Jvyq8K9QUV.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "date": "28/09/25",
+          "text": "Derin’le izledik köyde . Senaryo çok güzel konu beğendik",
+          "watchedBy": "ss"
+        }
+      ],
+      "writers": [
+        "Seth Worley"
+      ],
+      "watchedAt": "05/10/25",
+      "status": "watched"
+    },
+    {
+      "imdb": "tt0499448",
+      "watchedEmoji": "👍",
+      "title": "The Chronicles of Narnia: Prince Caspian",
+      "year": "2008",
+      "rt": 66,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": 6.5,
+      "id": "tmdb2454",
+      "overview": "One year after their incredible adventures in the Lion, the Witch and the Wardrobe, Peter, Edmund, Lucy and Susan Pevensie return to Narnia to aid a young prince whose life has been threatened by the evil King Miraz. Now, with the help of a colorful cast of new characters, including Trufflehunter the badger and Nikabrik the dwarf, the Pevensie clan embarks on an incredible quest to ensure that Narnia is returned to its rightful heir.",
+      "type": "movie",
+      "cineselectRating": 73,
+      "watchedBy": "s❤️d",
+      "cast": [
+        "Ben Barnes",
+        "Skandar Keynes",
+        "Georgie Henley",
+        "William Moseley",
+        "Anna Popplewell",
+        "Tilda Swinton",
+        "Peter Dinklage",
+        "Sergio Castellitto",
+        "Eddie Izzard"
+      ],
+      "directors": [
+        "Andrew Adamson",
+        "Jakub Dvorak",
+        "Alexa Alden",
+        "Phil Jones",
+        "Michaela Strnadová",
+        "Jen Butcher",
+        "Martina Götthansova",
+        "Ludek Vomacka",
+        "Allan Poppleton",
+        "Frantisek Rezek",
+        "Emma Hinton",
+        "Jane McCurdy",
+        "Jeff Okabayashi",
+        "Richard Matthews",
+        "John Mahaffie",
+        "Dean Wright",
+        "K.C. Hodenfield",
+        "Amand Weaver",
+        "Stephanie Weststrate",
+        "Martin Sebik",
+        "Vlastimil Kadeřábek",
+        "Bryan Lee Hudkins",
+        "Gabriel Reid"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/qxz3WIyjZiSKUhaTIEJ3c1GcC9z.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "date": "02/10/25",
+          "text": "dün bir başladık ... prens li mrensli imdb si düşük müş ama bakacağız",
+          "watchedBy": "s❤️d"
+        }
+      ],
+      "writers": [
+        "Andrew Adamson",
+        "Christopher Markus",
+        "Stephen McFeely",
+        "C. S. Lewis"
+      ],
+      "watchedAt": "02/10/25",
+      "status": "watched"
+    },
+    {
+      "imdb": "tt0363771",
+      "watchedEmoji": "👍",
+      "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+      "year": "2005",
+      "rt": 76,
+      "genres": [
+        "Adventure",
+        "Family",
+        "Fantasy"
+      ],
+      "imdbRating": 6.9,
+      "id": "tmdb411",
+      "overview": "Siblings Lucy, Edmund, Susan and Peter step through a magical wardrobe and find the land of Narnia. There, they discover a charming, once peaceful kingdom that has been plunged into eternal winter by the evil White Witch, Jadis. Aided by the wise and magnificent lion, Aslan, the children lead Narnia into a spectacular, climactic battle to be free of the Witch's glacial powers forever.",
+      "type": "movie",
+      "cineselectRating": 73,
+      "watchedBy": "s❤️d",
+      "cast": [
+        "Tilda Swinton",
+        "Georgie Henley",
+        "William Moseley",
+        "Anna Popplewell",
+        "Skandar Keynes",
+        "Liam Neeson",
+        "James McAvoy",
+        "Jim Broadbent",
+        "Ray Winstone"
+      ],
+      "directors": [
+        "Andrew Adamson",
+        "Sarah Rose",
+        "K.C. Hodenfield",
+        "Jeff Okabayashi",
+        "Emma Hinton",
+        "Phil Neilson",
+        "Katie Flannigan",
+        "Simon Ambridge",
+        "Chris Castaldi",
+        "Maria Czech",
+        "Vojta Hlavicka",
+        "Katie Hutchinson",
+        "Gene Keelan",
+        "Jiří Ostrý",
+        "Frantisek Rezek",
+        "Tony Simpson",
+        "Mary Soan",
+        "Anton Steel",
+        "Rpin Suwannath",
+        "Mark Taylor",
+        "Terri Kilmartin",
+        "Jo Warren",
+        "Amand Weaver",
+        "Dean Wright"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/iREd0rNCjYdf5Ar0vfaW32yrkm.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "date": "02/10/25",
+          "text": "baba, sketch filmine benzer film bul bana dedi Derin'lik biz de bulduk yarısını köy yolunda yarısını evde yarısını yalnız yarısını beraber izledik",
+          "watchedBy": "s❤️d"
+        }
+      ],
+      "writers": [
+        "Ann Peacock",
+        "Andrew Adamson",
+        "Christopher Markus",
+        "Stephen McFeely",
+        "C. S. Lewis"
+      ],
+      "watchedAt": "02/10/25",
+      "status": "watched"
+    },
+    {
+      "imdb": "tt0259711",
+      "watchedEmoji": "😐",
+      "title": "Vanilla Sky",
+      "year": "2001",
+      "genres": [
+        "Fantasy",
+        "Mystery",
+        "Romance",
+        "Science Fiction"
+      ],
+      "rt": 41,
+      "imdbRating": 6.9,
+      "id": "tmdb1903",
+      "overview": "David Aames has it all: wealth, good looks and gorgeous women on his arm. But just as he begins falling for the warmhearted Sofia, his face is horribly disfigured in a car accident. That's just the beginning of his troubles as the lines between illusion and reality, between life and death, are blurred.",
+      "type": "movie",
+      "cineselectRating": 88,
+      "watchedBy": "ss",
+      "cast": [
+        "Tom Cruise",
+        "Penélope Cruz",
+        "Cameron Diaz",
+        "Kurt Russell",
+        "Jason Lee",
+        "Noah Taylor",
+        "Timothy Spall",
+        "Tilda Swinton",
+        "Michael Shannon"
+      ],
+      "directors": [
+        "Cameron Crowe",
+        "Dianne Dreyer",
+        "Ana Maria Quintana",
+        "Buddy Joe Hooker",
+        "Stephen E. Hagen",
+        "Jonathan Sanger",
+        "David McGiffert"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/cAh2pCiNPftsY3aSqJuIOde7uWr.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "date": "30/09/25",
+          "text": "Çok bölük pörçük izledim konuyu anlamak  için ChatGPT yaptım çok güzel konusu varmış 🙂",
+          "watchedBy": "ss"
+        }
+      ],
+      "writers": [
+        "Alejandro Amenábar",
+        "Mateo Gil",
+        "Cameron Crowe"
+      ],
+      "watchedAt": "30/09/25",
+      "status": "watched"
+    },
+    {
+      "imdb": "tt1392214",
+      "rt": 81,
+      "title": "Prisoners",
+      "year": "2013",
+      "watchedEmoji": "👍",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": 8.2,
+      "id": "tmdb146233",
+      "overview": "Keller Dover is facing every parent’s worst nightmare. His six-year-old daughter, Anna, is missing, together with her young friend, Joy, and as minutes turn to hours, panic sets in. The only lead is a dilapidated RV that had earlier been parked on their street.",
+      "type": "movie",
+      "cineselectRating": 73,
+      "watchedBy": "ss",
+      "cast": [
+        "Hugh Jackman",
+        "Jake Gyllenhaal",
+        "Viola Davis",
+        "Maria Bello",
+        "Terrence Howard",
+        "Melissa Leo",
+        "Paul Dano",
+        "Dylan Minnette",
+        "Zoë Soul"
+      ],
+      "directors": [
+        "Denis Villeneuve",
+        "Michael Saunders",
+        "Gail Hunter",
+        "Karen Davis",
+        "Donald Sparks"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/jsS3a3ep2KyBVmmiwaz3LvK49b1.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "watchedBy": "ss",
+          "text": "Merak ediyorum eski ve imdb si yüksek",
+          "date": "07/09/25"
+        },
+        {
+          "date": "28/09/25",
+          "text": "İzledim tek başıma oyunculuk ta senaryo da yi tekrar izlenir",
+          "watchedBy": "ss"
+        }
+      ],
+      "writers": [
+        "Aaron Guzikowski"
+      ],
+      "watchedAt": "28/09/25",
+      "status": "watched"
+    },
+    {
+      "imdb": "tt22375054",
+      "watchedEmoji": "😐",
+      "title": "Strange Darling",
+      "year": "2024",
+      "watchedAt": "21/09/25",
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Crime"
+      ],
+      "imdbRating": 7.1,
+      "id": "tmdb1029281",
+      "overview": "Nothing is what it seems when a twisted one-night stand spirals into a serial killer’s vicious murder spree.",
+      "type": "movie",
+      "cineselectRating": 71,
+      "watchedBy": "öz❤️ss",
+      "cast": [
+        "Willa Fitzgerald",
+        "Kyle Gallner",
+        "Madisen Beaty",
+        "Bianca A. Santos",
+        "Steven Michael Quezada",
+        "Ed Begley Jr.",
+        "Barbara Hershey",
+        "Denise Grayson",
+        "Eugenia Kuzmina"
+      ],
+      "directors": [
+        "JT Mollner",
+        "James Grayford"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/kWNCRgt3ocv19bYO0sk7TRuZuFY.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "watchedBy": "öz❤️ss",
+          "text": "Tam ters köşe 👍 beğendik pazar gece gece  son seçim di",
+          "date": "21/09/25"
+        }
+      ],
+      "writers": [
+        "JT Mollner"
+      ],
+      "rt": 96,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt8092118",
+      "watchedEmoji": "👍👍👍",
+      "title": "Fate",
+      "year": "2024",
+      "watchedAt": "21/09/25",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Drama",
+        "Romance",
+        "Fantasy",
+        "Action"
+      ],
+      "imdbRating": 7.9,
+      "id": "tmdb1368165",
+      "overview": "The battle rages on as Shirou continues to protect Sakura, now consumed by the darkness. He joins forces with Rin to end the Holy Grail War, while Illyasviel, who knows the truth behind it, confronts her fate. Amidst the chaos, Zouken plots to manipulate Sakura for his own desires. The final fight begins.",
+      "type": "movie",
+      "cineselectRating": 74,
+      "watchedBy": "öz❤️ss",
+      "cast": [
+        "Yu Asakawa",
+        "Michael Donovan",
+        "Melissa Fahn",
+        "Noriaki Sugiyama",
+        "Noriko Shitaya",
+        "Ayako Kawasumi",
+        "Kana Ueda",
+        "Mai Kadowaki",
+        "Miki Ito"
+      ],
+      "directors": [
+        "Tomonori Sudô",
+        "Takuro Takahashi",
+        "Tomonori Sudo",
+        "Takahiro Miura",
+        "Ken Takahashi",
+        "Takuya Nonaka",
+        "Kei Tsunematsu"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/yonelGVN7h4HSFC5H99EfzygiZe.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "date": "21/09/25",
+          "text": "Güzel filmmiş bir ara izleyelim, orijinal ismi MUKADDERAT",
+          "watchedBy": "öz"
+        },
+        {
+          "date": "07/09/25",
+          "text": "bu flimin imdb linki doğru yere gitmiyor ama burada yer alsın diye ekledim",
+          "watchedBy": "ss"
+        },
+        {
+          "date": "21/09/25",
+          "text": "Şimdi başladık güzel eğlenceli başladı 🙂 öyle de bitti pazar günü telefonla takılırken izlenecek filmlerden..",
+          "watchedBy": "öz❤️ss"
+        }
+      ],
+      "writers": [
+        "Kinoko Nasu",
+        "Akira Hiyama"
+      ],
+      "rt": 0,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt5715874",
+      "watchedEmoji": "😐",
+      "title": "The Killing of a Sacred Deer",
+      "year": "2017",
+      "rt": 79,
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": 7.0,
+      "id": "tmdb399057",
+      "overview": "Dr. Steven Murphy is a renowned cardiovascular surgeon who presides over a spotless household with his wife and two children. Lurking at the margins of his idyllic suburban existence is Martin, a fatherless teen who insinuates himself into the doctor's life in gradually unsettling ways.",
+      "type": "movie",
+      "cineselectRating": 69,
+      "watchedBy": "öz❤️ss",
+      "cast": [
+        "Barry G. Bernson",
+        "Herb Caillouet",
+        "Bill Camp",
+        "Colin Farrell",
+        "Nicole Kidman",
+        "Barry Keoghan",
+        "Raffey Cassidy",
+        "Sunny Suljic",
+        "Alicia Silverstone"
+      ],
+      "directors": [
+        "Yorgos Lanthimos",
+        "Belle Francisco",
+        "Atilla Salih Yücer",
+        "Peter Wolf"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/e4DGlsc9g0h5AyoyvvAuIRnofN7.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "date": "20/09/25",
+          "text": "Hayret izlememişiz bunfilmi  Kidman ve Ferral a rağmen",
+          "watchedBy": "öz❤️ss"
+        },
+        {
+          "date": "21/09/25",
+          "text": "lanete inanır mısın ?çok kasvetli",
+          "watchedBy": "öz❤️ss"
+        }
+      ],
+      "writers": [
+        "Yorgos Lanthimos",
+        "Efthimis Filippou",
+        "Efthymis Filippou"
+      ],
+      "watchedAt": "20/09/25",
+      "status": "watched"
+    },
+    {
+      "imdb": "tt27534307",
+      "rt": 82,
+      "title": "Speak No Evil",
+      "year": "2024",
+      "watchedEmoji": "👍",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "imdbRating": 6.8,
+      "id": "tmdb1114513",
+      "overview": "When an American family is invited to spend the weekend at the idyllic country estate of a charming British family they befriended on vacation, what begins as a dream holiday soon warps into a snarled psychological nightmare.",
+      "type": "movie",
+      "cineselectRating": 71,
+      "watchedBy": "öz❤️ss",
+      "cast": [
+        "James McAvoy",
+        "Mackenzie Davis",
+        "Scoot McNairy",
+        "Aisling Franciosi",
+        "Alix West Lefler",
+        "Dan Hough",
+        "Kris Hitchen",
+        "Motaz Malhees",
+        "Jakob Højlev Jørgensen"
+      ],
+      "directors": [
+        "James Watkins",
+        "Caroline Bowker",
+        "Alexander Holt",
+        "Tom Rye",
+        "Helen Fraser",
+        "Francesca Kaimer Millea",
+        "Rio Sneddon",
+        "Ella Rankin",
+        "Simon Duric",
+        "Terry McShane"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/6NwAlU6ZH6ua3sYpFAUpUnoKUmi.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "watchedBy": "ss",
+          "text": "Çok iyi gerilim .Filmi yarıda kapatmak istedim şu an izlerken yazıyorum şok gerginim",
+          "date": "12/09/25"
+        }
+      ],
+      "writers": [
+        "James Watkins",
+        "Christian Tafdrup",
+        "Mads Tafdrup"
+      ],
+      "watchedAt": "12/09/25",
+      "status": "watched"
+    },
+    {
+      "imdb": "tt0066921",
+      "watchedEmoji": "👍👍",
+      "title": "A Clockwork Orange",
+      "year": "1971",
+      "watchedAt": "12/09/25",
+      "genres": [
+        "Crime",
+        "Sci-Fi",
+        "Science Fiction"
+      ],
+      "imdbRating": 8.2,
+      "id": "tmdb185",
+      "overview": "In a near-future Britain, young Alexander DeLarge and his pals get their kicks beating and raping anyone they please. When not destroying the lives of others, Alex swoons to the music of Beethoven. The state, eager to crack down on juvenile crime, gives an incarcerated Alex the option to undergo an invasive procedure that'll rob him of all personal agency. In a time when conscience is a commodity, can Alex change his tune?",
+      "type": "movie",
+      "cineselectRating": 82,
+      "watchedBy": "ss",
+      "cast": [
+        "Malcolm McDowell",
+        "Patrick Magee",
+        "Michael Bates",
+        "Carl Duering",
+        "Warren Clarke",
+        "James Marcus",
+        "Michael Tarn",
+        "Miriam Karlin",
+        "Adrienne Corri"
+      ],
+      "directors": [
+        "Stanley Kubrick",
+        "Derek Cracknell",
+        "Dusty Symonds",
+        "June Randall"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/4sHeTAp65WrSSuc05nRBKddhBxO.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "watchedBy": "ss",
+          "text": "Kubrick filmlerini chat gpt ile analiz ediyor tartışıyoruz 2001/eyeswideshot şimdi de bu",
+          "date": "10/09/25"
+        }
+      ],
+      "writers": [
+        "Stanley Kubrick",
+        "Anthony Burgess"
+      ],
+      "rt": 86,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt0120663",
+      "watchedEmoji": "👍👍",
+      "title": "Eyes Wide Shut",
+      "year": "1999",
+      "watchedAt": "12/09/25",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": 7.5,
+      "id": "tmdb345",
+      "overview": "After Dr. Bill Harford's wife, Alice, admits to having sexual fantasies about a man she met, Bill becomes obsessed with having a sexual encounter. He discovers an underground sexual group and attends one of their meetings -- and quickly discovers that he is in over his head.",
+      "type": "movie",
+      "cineselectRating": 84,
+      "watchedBy": "ss",
+      "cast": [
+        "Tom Cruise",
+        "Nicole Kidman",
+        "Todd Field",
+        "Sydney Pollack",
+        "Marie Richardson",
+        "Rade Šerbedžija",
+        "Vinessa Shaw",
+        "Alan Cumming",
+        "Sky du Mont"
+      ],
+      "directors": [
+        "Stanley Kubrick",
+        "Rhun Francis",
+        "Becky Hunt",
+        "Brian W. Cook",
+        "Adrian Toynton",
+        "Annie Simpson"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/knEIz1eNGl5MQDbrEAVWA7iRqF9.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "watchedBy": "ss",
+          "text": "İzledim ama tekrar izlemeye  değer unuttum",
+          "date": "07/09/25"
+        },
+        {
+          "watchedBy": "ss",
+          "text": "José Saramago Körlük geldi aklıma.. insan görülmediğinde veya maske taktığında medeni kalabilir mi? N.Kidman,Tom Crusie  ne kadar gençmiş 9 evliymişler ,2 yıl daha kalmışlar 400gün çekimler sürmüş çok yorucuymuş bu filmde olmak",
+          "date": "09/09/25"
+        }
+      ],
+      "writers": [
+        "Stanley Kubrick",
+        "Frederic Raphael",
+        "Arthur Schnitzler"
+      ],
+      "rt": 76,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt0139809",
+      "watchedEmoji": "👍👍",
+      "title": "The Thirteenth Floor",
+      "year": "1999",
+      "rt": 28,
+      "genres": [
+        "Mystery",
+        "Sci-Fi",
+        "Thriller",
+        "Science Fiction"
+      ],
+      "imdbRating": 7.0,
+      "id": "tmdb1090",
+      "overview": "In Los Angeles, a wealthy man, known as Mr. Fuller, discovers a shocking secret about the world he lives in. Fearing for his life, he leaves a desperate message for a friend of his in the most unexpected place.",
+      "type": "movie",
+      "cineselectRating": 82,
+      "watchedBy": "ss",
+      "cast": [
+        "Craig Bierko",
+        "Gretchen Mol",
+        "Armin Mueller-Stahl",
+        "Vincent D'Onofrio",
+        "Dennis Haysbert",
+        "Steven Schub",
+        "Jeremy Roberts",
+        "Rif Hutton",
+        "Leon Rippy"
+      ],
+      "directors": [
+        "Josef Rusnak",
+        "Kim Berner",
+        "Kim H. Winther",
+        "Lars P. Winther"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/7oaie3ZBc9UuWZLF24crro1pone.jpg",
+      "comments": [
+        {
+          "date": "07/09/25",
+          "text": "test yorum4",
+          "watchedBy": "ss"
+        },
+        {
+          "date": "06/09/25",
+          "text": "matrix ile aynı yıl çevrilen benzer üç flim olduğunu chatgptden örğneince izledimaa",
+          "watchedBy": "ss"
+        }
+      ],
+      "writers": [
+        "Daniel F. Galouye",
+        "Josef Rusnak",
+        "Ravel Centeno-Rodriguez"
+      ],
+      "watchedAt": "05/09/25",
+      "status": "watched"
+    },
+    {
+      "imdb": "tt0086979",
+      "watchedEmoji": "👍",
+      "title": "Blood Simple",
+      "year": "1984",
+      "watchedAt": "05/09/25",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": 7.5,
+      "id": "tmdb11368",
+      "overview": "The owner of a seedy small-town Texas bar discovers that one of his employees is having an affair with his wife. A chaotic chain of misunderstandings, lies and mischief ensues after he devises a plot to have them murdered.",
+      "type": "movie",
+      "cineselectRating": 79,
+      "watchedBy": "ss",
+      "cast": [
+        "John Getz",
+        "Frances McDormand",
+        "Dan Hedaya",
+        "Samm-Art Williams",
+        "M. Emmet Walsh",
+        "Deborah Neumann",
+        "Raquel Gavia",
+        "Van Brooks",
+        "Señor Marco"
+      ],
+      "directors": [
+        "Joel Coen",
+        "Ethan Coen",
+        "Shannon Wood",
+        "Steve Love",
+        "Deborah Reinisch",
+        "Andreas Laven"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/svU6pu4lfHn0T5BVZchVxL58HB5.jpg",
+      "comments": [
+        {
+          "watchedBy": "ss",
+          "text": "coen kardeşler ,kara mizah karakterlerinin ilk izlerini taşıyan güzel bir filmdi",
+          "date": "06 Eylül 2025 Cumartesi"
+        }
+      ],
+      "writers": [
+        "Joel Coen",
+        "Ethan Coen"
+      ],
+      "rt": 94,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt0477348",
+      "watchedEmoji": "👍👍",
+      "title": "No Country for Old Men",
+      "year": "2007",
+      "watchedAt": "05/09/25",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller",
+        "Western"
+      ],
+      "imdbRating": 8.2,
+      "id": "tmdb6977",
+      "overview": "Llewelyn Moss stumbles upon dead bodies, $2 million and a hoard of heroin in a Texas desert, but methodical killer Anton Chigurh comes looking for it, with local sheriff Ed Tom Bell hot on his trail. The roles of prey and predator blur as the violent pursuit of money and justice collide.",
+      "type": "movie",
+      "cineselectRating": 85,
+      "watchedBy": "ss",
+      "cast": [
+        "Tommy Lee Jones",
+        "Javier Bardem",
+        "Josh Brolin",
+        "Woody Harrelson",
+        "Kelly Macdonald",
+        "Garret Dillahunt",
+        "Tess Harper",
+        "Barry Corbin",
+        "Stephen Root"
+      ],
+      "directors": [
+        "Ethan Coen",
+        "Joel Coen",
+        "Thomas Johnston",
+        "Peter Dress",
+        "Bac DeLorme",
+        "Jery Hewitt",
+        "Betsy Magruder",
+        "Mamie Mitchell"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/6d5XOczc226jECq0LIX0siKtgHR.jpg",
+      "comments": [
+        {
+          "watchedBy": "ss",
+          "text": "Coen kardeşlerin bir başyapıtı tekrar tekrar izlenecek bir film çok beğendim",
+          "date": "06 Eylül 2025 Cumartesi"
+        },
+        {
+          "watchedBy": "ss",
+          "text": "nasıl bugüne kadar izlememişim anlamadım",
+          "date": "06 Eylül 2025 Cumartesi"
+        }
+      ],
+      "writers": [
+        "Joel Coen",
+        "Ethan Coen",
+        "Cormac McCarthy",
+        "Narges Takesh"
+      ],
+      "rt": 93,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt0070735",
+      "watchedEmoji": "👍👍",
+      "title": "The Sting",
+      "year": "1973",
+      "watchedAt": "05/09/25",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "imdbRating": 8.3,
+      "id": "tmdb9277",
+      "overview": "A novice con man teams up with an acknowledged master to avenge the murder of a mutual friend by pulling off the ultimate big con and swindling a fortune from a big-time mobster.",
+      "type": "movie",
+      "cineselectRating": 81,
+      "watchedBy": "ss",
+      "cast": [
+        "Paul Newman",
+        "Robert Redford",
+        "Robert Shaw",
+        "Charles Durning",
+        "Ray Walston",
+        "Eileen Brennan",
+        "Harold Gould",
+        "John Heffernan",
+        "Dana Elcar"
+      ],
+      "directors": [
+        "George Roy Hill",
+        "Charlsie Bryant",
+        "Ray Gosnell Jr.",
+        "Charles Dismukes"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/4VdQopZb0lx13Me3yxE5rUXMGCI.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "date": "17/09/25",
+          "text": "Harika bir filmdi Hollywood u holywwod yapanlar bunlar işte diyorsun . Robert Redford yaşıyormuş hala dedim izlerken bir hafta sonra öldü ☹️",
+          "watchedBy": "ss"
+        }
+      ],
+      "writers": [
+        "David S. Ward"
+      ],
+      "rt": 93,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt0053125",
+      "watchedEmoji": "👍👍",
+      "title": "North by Northwest",
+      "year": "1959",
+      "watchedAt": "02/09/25",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": 8.3,
+      "id": "tmdb213",
+      "overview": "Advertising man Roger Thornhill is mistaken for a spy, triggering a deadly cross-country chase.",
+      "type": "movie",
+      "cineselectRating": 80,
+      "watchedBy": "öz❤️ss",
+      "cast": [
+        "Cary Grant",
+        "Eva Marie Saint",
+        "James Mason",
+        "Jessie Royce Landis",
+        "Leo G. Carroll",
+        "Josephine Hutchinson",
+        "Philip Ober",
+        "Martin Landau",
+        "Adam Williams"
+      ],
+      "directors": [
+        "Alfred Hitchcock",
+        "Robert Saunders"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/kNOFPQrel9YFCVzI0DF8FnCEpCw.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "watchedBy": "ss",
+          "text": "başladık ama izleyemedik çünkü dosyalar bozuk kesik kesik",
+          "date": "07/09/25"
+        }
+      ],
+      "writers": [
+        "Ernest Lehman"
+      ],
+      "rt": 97,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt1210166",
+      "watchedEmoji": "👍",
+      "title": "Moneyball",
+      "year": "2011",
+      "watchedAt": "01/09/25",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Sport"
+      ],
+      "imdbRating": 7.6,
+      "id": "tmdb60308",
+      "overview": "The story of Oakland Athletics general manager Billy Beane's successful attempt to put together a baseball team on a budget, by employing computer-generated analysis to draft his players.",
+      "type": "movie",
+      "cineselectRating": 78,
+      "watchedBy": "ss",
+      "cast": [
+        "Brad Pitt",
+        "Robin Wright",
+        "Jonah Hill",
+        "Philip Seymour Hoffman",
+        "Chris Pratt",
+        "Stephen Bishop",
+        "Reed Diamond",
+        "Brent Jennings",
+        "Ken Medlock"
+      ],
+      "comment": "bu filmi hiç izlemedime şaşırıyorum  hem de gerçek hayat hikayesiymiş — (ss) • 06 Eylül 2025 Cumartesi 08:50",
+      "directors": [
+        "Bennett Miller",
+        "Sharron Reynolds-Enriquez",
+        "Scott Robertson",
+        "Casey Mako",
+        "Courtenay Miles",
+        "Jonas Spaccarotelli",
+        "Brendon Breese"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/4yIQq1e6iOcaZ5rLDG3lZBP3j7a.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "watchedBy": "ss",
+          "text": "spor müsabakalarının hele hele beyzbol amerikan futbolu gibi filmler çok ilgimi çekmez brad Pitt için izledim amagerçek bir  hikayeymiş ve çok başarılı buldum",
+          "date": "06/09/25"
+        }
+      ],
+      "writers": [
+        "Steven Zaillian",
+        "Aaron Sorkin",
+        "Stan Chervin",
+        "Brian A. Alexander",
+        "Michael Lewis"
+      ],
+      "rt": 94,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt16311594",
+      "watchedEmoji": "👍",
+      "title": "F1",
+      "year": "2025",
+      "watchedAt": "01/09/25",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sport"
+      ],
+      "imdbRating": 7.9,
+      "id": "tmdb911430",
+      "overview": "Racing legend Sonny Hayes is coaxed out of retirement to lead a struggling Formula 1 team—and mentor a young hotshot driver—while chasing one more chance at glory.",
+      "type": "movie",
+      "cineselectRating": 73,
+      "watchedBy": "ss",
+      "cast": [
+        "Brad Pitt",
+        "Damson Idris",
+        "Javier Bardem",
+        "Kerry Condon",
+        "Tobias Menzies",
+        "Kim Bodnia",
+        "Sarah Niles",
+        "Will Merrick",
+        "Joseph Balderrama"
+      ],
+      "directors": [
+        "Joseph Kosinski",
+        "Toby Hefferman",
+        "Monika Petrillo",
+        "Zoe Morgan",
+        "Adam Kirley",
+        "Donald E G Bentley",
+        "Kailyn Dabkowski",
+        "Lisa Vick",
+        "Gary Powell"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/9PXZIUsSDh4alB80jheWX4fhZmy.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "watchedBy": "ss",
+          "text": "Brad Pitt bakışlarından yaşı biraz belli oluyor artık yine de karizma ..",
+          "date": "09/09/25"
+        }
+      ],
+      "writers": [
+        "Joseph Kosinski",
+        "Ehren Kruger"
+      ],
+      "rt": 83,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt0116282",
+      "watchedEmoji": "👍👍👍",
+      "title": "Fargo",
+      "year": "1996",
+      "watchedAt": "28/08/25",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": 8.1,
+      "id": "tmdb275",
+      "overview": "Jerry, a small-town Minnesota car salesman is bursting at the seams with debt... but he's got a plan. He's going to hire two thugs to kidnap his wife in a scheme to collect a hefty ransom from his wealthy father-in-law. It's going to be a snap and nobody's going to get hurt... until people start dying. Enter Police Chief Marge, a coffee-drinking, parka-wearing - and extremely pregnant - investigator who'll stop at nothing to get her man. And if you think her small-time investigative skills will give the crooks a run for their ransom... you betcha!",
+      "type": "movie",
+      "cineselectRating": 92,
+      "watchedBy": "öz❤️ss",
+      "cast": [
+        "William H. Macy",
+        "Frances McDormand",
+        "Steve Buscemi",
+        "Peter Stormare",
+        "Harve Presnell",
+        "John Carroll Lynch",
+        "Kristin Rudrüd",
+        "Bruce Bohne",
+        "Steve Reevis"
+      ],
+      "directors": [
+        "Joel Coen",
+        "Ethan Coen",
+        "Donald Murphy",
+        "Michelangelo Csaba Bolla",
+        "James Alan Hensz",
+        "Brian O'Kelley",
+        "T. Kukovinski"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/rt7cpEr1uP6RTZykBFhBTcRaKvG.jpg",
+      "comments": [
+        {
+          "date": "06 Eylül 2025 Cumartesi",
+          "text": "daha önce izlemiştik ama hatırlayamadık tekrar izledik bayıldık",
+          "watchedBy": "öz"
+        }
+      ],
+      "writers": [
+        "Ethan Coen",
+        "Joel Coen"
+      ],
+      "rt": 95,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt0047396",
+      "watchedEmoji": "👍👍",
+      "title": "Rear Window",
+      "year": "1954",
+      "watchedAt": "20/08/25",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": 8.5,
+      "id": "tmdb567",
+      "overview": "A wheelchair-bound photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder.",
+      "type": "movie",
+      "cineselectRating": 80,
+      "watchedBy": "öz",
+      "cast": [
+        "James Stewart",
+        "Grace Kelly",
+        "Wendell Corey",
+        "Thelma Ritter",
+        "Raymond Burr",
+        "Judith Evelyn",
+        "Ross Bagdasarian",
+        "Georgine Darcy",
+        "Sara Berner"
+      ],
+      "directors": [
+        "Alfred Hitchcock",
+        "Herbert Coleman"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/ILVF0eJxHMddjxeQhswFtpMtqx.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "watchedBy": "ss",
+          "text": "özlem izledi ama ben henüz izlemedim",
+          "date": "06/09/25"
+        }
+      ],
+      "writers": [
+        "John Michael Hayes",
+        "Cornell Woolrich"
+      ],
+      "rt": 99,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt9639470",
+      "watchedEmoji": "👍",
+      "title": "Last Night in Soho",
+      "year": "2021",
+      "rt": 75,
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdbRating": 7.0,
+      "id": "tmdb576845",
+      "overview": "A young girl, passionate about fashion design, is mysteriously able to enter the 1960s where she encounters her idol, a dazzling wannabe singer. But 1960s London is not what it seems, and time seems to be falling apart with shady consequences.",
+      "type": "movie",
+      "cineselectRating": 75,
+      "watchedBy": "öz",
+      "cast": [
+        "Thomasin McKenzie",
+        "Anya Taylor-Joy",
+        "Matt Smith",
+        "Rita Tushingham",
+        "Michael Ajao",
+        "Synnøve Karlsen",
+        "Pauline McLynn",
+        "Terence Stamp",
+        "Diana Rigg"
+      ],
+      "directors": [
+        "Edgar Wright",
+        "Jeremy Lovering",
+        "Paul Cathie",
+        "Olivia Fitzroy",
+        "Richard Graysmark",
+        "Paula Casarin"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/n1ZRmjlk1BJTY7aASqACfPAaLn2.jpg",
+      "comments": [
+        {
+          "date": "06 Eylül 2025 Cumartesi",
+          "text": "şaşırtıcı sonu var",
+          "watchedBy": "öz"
+        }
+      ],
+      "writers": [
+        "Edgar Wright",
+        "Krysty Wilson-Cairns"
+      ],
+      "watchedAt": "20/08/25",
+      "status": "watched"
+    },
+    {
+      "imdb": "tt0072684",
+      "watchedEmoji": "👍👍",
+      "title": "Barry Lyndon",
+      "year": "1975",
+      "watchedAt": "12/08/25",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "War",
+        "Romance",
+        "History"
+      ],
+      "imdbRating": 8.1,
+      "id": "tmdb3175",
+      "overview": "An Irish rogue uses his cunning and wit to work his way up the social classes of 18th century England, transforming himself from the humble Redmond Barry into the noble Barry Lyndon.",
+      "type": "movie",
+      "cineselectRating": 81,
+      "watchedBy": "ss",
+      "cast": [
+        "Ryan O'Neal",
+        "Marisa Berenson",
+        "Patrick Magee",
+        "Hardy Krüger",
+        "Steven Berkoff",
+        "Gay Hamilton",
+        "Marie Kean",
+        "Diana Körner",
+        "Murray Melvin"
+      ],
+      "directors": [
+        "Stanley Kubrick",
+        "Michael Stevenson",
+        "David Tomblin",
+        "Brian W. Cook"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/x2JQCgLjieWOwvImeGtLmuNgsrq.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "watchedBy": "öz",
+          "text": "coen kardeşlerin görselliğin çok güzel olduğu ilk filmlerinden sonraki filmlerine ait ipuçları var ama genel olarak görsellik içeren bir flim bir daha izler miyim izlemem...",
+          "date": "07/09/25"
+        },
+        {
+          "watchedBy": "ss",
+          "text": "görsellik harika  ancak coen kardeşlerin kara mizahı henüz vitrine çıkmamış",
+          "date": "07/09/25"
+        }
+      ],
+      "writers": [
+        "Stanley Kubrick",
+        "William Makepeace Thackeray"
+      ],
+      "rt": 78,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt0062622",
+      "watchedEmoji": "👍👍",
+      "title": "2001: A Space Odyssey",
+      "year": "1968",
+      "watchedAt": "17/07/25",
+      "genres": [
+        "Adventure",
+        "Sci-Fi",
+        "Science Fiction",
+        "Mystery"
+      ],
+      "imdbRating": 8.3,
+      "id": "tmdb62",
+      "overview": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer.",
+      "type": "movie",
+      "cineselectRating": 82,
+      "watchedBy": "ss",
+      "cast": [
+        "Keir Dullea",
+        "Gary Lockwood",
+        "William Sylvester",
+        "Douglas Rain",
+        "Daniel Richter",
+        "Leonard Rossiter",
+        "Margaret Tyzack",
+        "Robert Beatty",
+        "Sean Sullivan"
+      ],
+      "directors": [
+        "Stanley Kubrick",
+        "Derek Cracknell"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "watchedBy": "öz",
+          "text": "(filmi izlemeden önce) aslında maymun ve kemik sahnesi çok tanıdık, müzikler çok tanıdık ama filmi baştan sona izlemediğimi farkettim kokup kopuk izlemişim . ama 1968 de böyle bir filmin yapıldığına hala inanamıyorum aya bile gitmeden önce",
+          "date": "06/09/25"
+        }
+      ],
+      "writers": [
+        "Stanley Kubrick",
+        "Arthur C. Clarke"
+      ],
+      "rt": 90,
+      "status": "watched"
+    }
+  ],
+  "series": [
+    {
+      "watchedEmoji": "😐",
+      "watchedAt": "12/11/25",
+      "title": "Amsterdam Empire",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "year": "2025",
+      "imdb": "tt31835154",
+      "overview": "When Jack's affair comes to light, his wife Betty hatches a bitter plan to strip him of the thing he loves most: The Jackal, his coffeeshop empire.",
+      "id": "tmdb249586",
+      "imdbRating": 0.0,
+      "type": "show",
+      "cineselectRating": 71,
+      "watchedBy": "ss",
+      "cast": [
+        "Famke Janssen",
+        "Elise Schaap",
+        "Jade Olieberg",
+        "Jacob Derwig",
+        "Jesse Mensah",
+        "Yannick van de Velde"
+      ],
+      "directors": [
+        "Tom Willemse",
+        "Pieter Walther Boer",
+        "Lars Zijm",
+        "Kevin Van Roy",
+        "Marijke Driessen",
+        "Lisa Barnard",
+        "Noortje Gerestein"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/bssBGroBgZCHmn4jbbTmttt7VEq.jpg",
+      "blacklistedAt": null,
+      "writers": [
+        "Piet Matthys",
+        "Nico Moolenaar",
+        "Bart Uytdenhouwen"
+      ],
+      "rt": 0,
+      "status": "watched"
+    },
+    {
+      "imdb": "",
+      "watchedEmoji": "😐",
+      "title": "Monster: The Ed Gein Story",
+      "year": "2025",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "watchedAt": "11/10/25",
+      "imdbRating": 0.0,
+      "id": "tmdb286801",
+      "overview": "The shocking true-life tale of Ed Gein, the infamous murderer and grave robber who inspired many of Hollywood's most iconic on-screen killers.",
+      "type": "show",
+      "cineselectRating": 91,
+      "watchedBy": "öz❤️ss",
+      "cast": [
+        "Charlie Hunnam",
+        "Laurie Metcalf",
+        "Tom Hollander",
+        "Olivia Williams",
+        "Suzanna Son",
+        "Vicky Krieps",
+        "Lesley Manville",
+        "Joey Pollari",
+        "Charlie Hall"
+      ],
+      "directors": [],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/iDHzRALtZCzHVmx7uyjTTKvMAPB.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "date": "11/10/25",
+          "text": "Sapıklık cinayet delilik şizofreni gerçek hikaye tam bizlik 🙂",
+          "watchedBy": "öz❤️ss"
+        }
+      ],
+      "writers": [
+        "Ian Brennan"
+      ],
+      "rt": 0,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt2401256",
+      "watchedEmoji": "👍",
+      "title": "The Night Of",
+      "year": "2016",
+      "watchedAt": "28/09/25",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": 8.4,
+      "id": "tmdb66276",
+      "overview": "After a night of partying with a female stranger, a man wakes up to find her stabbed to death and is charged with her murder.",
+      "type": "show",
+      "cineselectRating": 74,
+      "watchedBy": "öz❤️ss",
+      "cast": [
+        "Riz Ahmed",
+        "John Turturro",
+        "Bill Camp",
+        "Payman Maadi",
+        "Jeannie Berlin",
+        "Poorna Jagannathan",
+        "Michael Kenneth Williams",
+        "Sofia Black-D'Elia"
+      ],
+      "directors": [],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/q13XJHdnsmxQL9rXRcnNDrZGHjO.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "watchedBy": "öz❤️ss",
+          "text": "Özlem dün başlamış dakika 27 de  filmin gidişini beğenip beni beklemiş şu an dakika 45 filan çok iyi gidiyor",
+          "date": "17/09/25"
+        },
+        {
+          "watchedBy": "öz❤️ss",
+          "text": "Erkan önerdi",
+          "date": "23/09/25"
+        }
+      ],
+      "writers": [
+        "Richard Price",
+        "Steven Zaillian"
+      ],
+      "rt": 0,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt23055142",
+      "watchedEmoji": "😐",
+      "title": "Black Rabbit",
+      "year": "2025",
+      "rt": 0,
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": 7.1,
+      "id": "tmdb249039",
+      "overview": "A rising-star restaurateur is forced into New York's criminal underworld when his chaotic brother returns to town with loan sharks on his trail.",
+      "type": "show",
+      "cineselectRating": 82,
+      "watchedBy": "öz❤️ss",
+      "cast": [
+        "Jude Law",
+        "Jason Bateman",
+        "Cleopatra Coleman",
+        "Chris Coy",
+        "Troy Kotsur",
+        "Abbey Lee",
+        "Odessa Young",
+        "Robin de Jesús"
+      ],
+      "directors": [],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/4e9CraVtGY00jLP2YGwsuEtaIjR.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "watchedBy": "ss",
+          "text": "Jude law",
+          "date": "20/09/25"
+        },
+        {
+          "watchedBy": "öz❤️ss",
+          "text": "Jason Bateman(ozark) , Jude law oynuyor nefes kesici başladı",
+          "date": "20/09/25"
+        },
+        {
+          "watchedBy": "ss",
+          "text": "Özem sıkıldı be beğendim güzel gidiyor bölüm 3",
+          "date": "21/09/25"
+        },
+        {
+          "watchedBy": "ss",
+          "text": "Son bölümdeyim çok iyi miş dizi bb Fargo dan sonra Ozark paralelinde rating li iyi dizi yapmışlar",
+          "date": "23/09/25"
+        }
+      ],
+      "writers": [
+        "Zach Baylin",
+        "Kate Susman"
+      ],
+      "watchedAt": "20/09/25",
+      "status": "watched"
+    },
+    {
+      "imdb": "tt13623632",
+      "watchedEmoji": null,
+      "title": "Alien: Earth",
+      "year": "2025",
+      "watchedAt": "07/09/25",
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller",
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "imdbRating": 0.0,
+      "id": "tmdb157239",
+      "overview": "When the mysterious deep space research vessel USCSS Maginot crash-lands on Earth, Wendy and a ragtag group of tactical soldiers make a fateful discovery that puts them face-to-face with the planet's greatest threat.",
+      "type": "show",
+      "cineselectRating": 85,
+      "watchedBy": "öz❤️ss",
+      "cast": [
+        "Sydney Chandler",
+        "Alex Lawther",
+        "Essie Davis",
+        "Samuel Blenkin",
+        "Babou Ceesay",
+        "Adarsh Gourav",
+        "Erana James",
+        "Lily Newmark",
+        "Jonathan Ajayi"
+      ],
+      "comment": "Coen kardeşlerin olduğunu duyunca şaşırdım Fargo dizisi ile bu dizinin aynı yönetmenler tarafından yapıldığını görmek şaşırtıcı — (ss) • 06 Eylül 2025 Cumartesi 08:47",
+      "directors": [],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/yueXS3q8BtoWekcHOATFHicLl3e.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "date": "06/09/25",
+          "text": "Çok iyi",
+          "watchedBy": "ss"
+        },
+        {
+          "date": "12/09/25",
+          "text": "Coen kardeşlerin üvey kardeşi;)Noah Hawley'in bu seri nin arkasında  olduğunu öğrenince  zaten  bilmeden başlamıştım  sonra daha da sarıldım.Her hafta yeni bölüm çıkıyor",
+          "watchedBy": "ss"
+        },
+        {
+          "date": "02/10/25",
+          "text": "sezon sonu 8nci bölüm de güzel di genel olarak güzel di",
+          "watchedBy": "ss"
+        }
+      ],
+      "writers": [
+        "Noah Hawley",
+        "Dan O'Bannon",
+        "Ronald Shusett"
+      ],
+      "rt": 0,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt15676170",
+      "watchedEmoji": "😐",
+      "title": "Atatürk 1881-1919",
+      "year": "2024",
+      "watchedAt": "07/09/25",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History",
+        "War & Politics",
+        "Documentary"
+      ],
+      "imdbRating": 8.8,
+      "id": "tmdb276344",
+      "overview": "The early life story of Veteran Mustafa Kemal Atatürk, the founding father of the Republic of Turkey and its first President, supreme commander of Turkish War of Independence, and revolutionary statesman.",
+      "type": "show",
+      "cineselectRating": 100,
+      "watchedBy": "ss",
+      "cast": [
+        "Aras Bulut Iynemli",
+        "Sarp Akkaya",
+        "Esra Bilgiç",
+        "Songül Öden",
+        "Mehmet Günsür"
+      ],
+      "directors": [
+        "Mehmet Ada Öztekin"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/1ycSNEDArSiapTHdiamVrYzQFt4.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "date": "07/09/25",
+          "text": "görki çok beğenmiş sabah mesajıyla bizi uyandırdı biz de izleyelim dedik :)=",
+          "watchedBy": "öz❤️ss"
+        }
+      ],
+      "writers": [],
+      "rt": 0,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt2802850",
+      "watchedEmoji": "😐",
+      "title": "Fargo",
+      "year": "2014",
+      "watchedAt": "07/09/25",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "imdbRating": 8.8,
+      "id": "tmdb60622",
+      "overview": "A close-knit anthology series dealing with stories involving malice, violence and murder based in and around Minnesota.",
+      "type": "show",
+      "cineselectRating": 93,
+      "watchedBy": "ss",
+      "cast": [
+        "Billy Bob Thornton",
+        "Martin Freeman",
+        "Allison Tolman",
+        "Juno Temple",
+        "Jennifer Jason Leigh",
+        "David Rysdahl",
+        "Joe Keery",
+        "Lamorne Morris",
+        "Richa Shukla Moorjani"
+      ],
+      "directors": [
+        "Sandi Cameron"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/6U9CPeD8obHzweikFhiLhpc7YBT.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "date": "12/09/25",
+          "text": "Noah Hawley 'indizisi bu ama coen kardeşlerin tüm karakteri burada . kara mizah müthiş",
+          "watchedBy": "ss"
+        },
+        {
+          "date": "07/09/25",
+          "text": "coenler'i Fargo ile tanıdım no country of old men ile anladım ,blood simple ile emin oldum ve Fargo dizisiyle onların takipçisi Noah Hawley'i  çok sevdim :)",
+          "watchedBy": "ss"
+        },
+        {
+          "date": "11/09/25",
+          "text": "Şu an 2nci sezon ortalarına geldik .evet evet bende bu dizi artık bb den sonra 2 numara . Bb bu diziden sonra çekilmiş 🙈",
+          "watchedBy": "ss"
+        }
+      ],
+      "writers": [
+        "Noah Hawley"
+      ],
+      "rt": 0,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt0773262",
+      "watchedEmoji": "👍👍",
+      "title": "Dexter",
+      "year": "2006",
+      "watchedAt": "18/06/25",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdbRating": 8.6,
+      "id": "tmdb1405",
+      "overview": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice.",
+      "type": "show",
+      "cineselectRating": 85,
+      "watchedBy": "öz",
+      "cast": [
+        "Michael C. Hall",
+        "Jennifer Carpenter",
+        "David Zayas",
+        "Geoff Pierson",
+        "James Remar",
+        "Aimee Garcia",
+        "Desmond Harrington",
+        "C.S. Lee"
+      ],
+      "directors": [],
+      "poster": "https://image.tmdb.org/t/p/w500/q8dWfc4JwQuv3HayIZeO84jAXED.jpg",
+      "comments": [
+        {
+          "watchedBy": "öz",
+          "text": "yaratıcı",
+          "date": "06 Eylül 2025 Cumartesi"
+        }
+      ],
+      "writers": [
+        "James Manos Jr.",
+        "Jeff Lindsay"
+      ],
+      "rt": 0,
+      "status": "watched"
+    },
+    {
+      "imdb": "tt5197860",
+      "watchedEmoji": "😐",
+      "title": "Tabula Rasa",
+      "year": "2017",
+      "watchedAt": "01/05/25",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller",
+        "Mystery"
+      ],
+      "imdbRating": 7.9,
+      "id": "tmdb74764",
+      "overview": "A psychological thriller about Mie, a young woman with amnesia who is locked up in a secure psychiatric hospital. Mie is visited by Detective Inspector Wolkers who claims she was the last person seen with the vanished Thomas Spectre. As a witness and prime suspect, she appears to be the sole key to this mysterious disappearance. In order to solve the puzzle and find Thomas, Mie has to reconstruct her lost memories and find her way back through the dark labyrinth of her recent past.",
+      "type": "show",
+      "cineselectRating": 73,
+      "watchedBy": "öz",
+      "cast": [
+        "Veerle Baetens",
+        "Stijn Van Opstal",
+        "Jeroen Perceval",
+        "Gene Bervoets",
+        "Natali Broods",
+        "Cécile Enthoven",
+        "Hilde Van Mieghem",
+        "Peter van den Begin",
+        "Lynn Van Royen"
+      ],
+      "directors": [
+        "Kaat Beels",
+        "Jonas Govaerts"
+      ],
+      "blacklistedBy": null,
+      "poster": "https://image.tmdb.org/t/p/w500/A8LZI3pv0VgXsfad9AFDtv6ZTJC.jpg",
+      "blacklistedAt": null,
+      "comments": [
+        {
+          "date": "07/09/25",
+          "text": "ben beğendim,elif'e de önerdim",
+          "watchedBy": "öz"
+        }
+      ],
+      "writers": [
+        "Veerle Baetens",
+        "Malin-Sarah Gozin",
+        "Christophe Dirickx"
+      ],
+      "rt": 0,
+      "status": "watched"
+    }
+  ]
 }
