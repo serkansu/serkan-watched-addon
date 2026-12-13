@@ -1,6 +1,52 @@
 {
   "movies": [
     {
+      "id": "tmdb10778",
+      "imdb": "tt0243133",
+      "title": "The Man Who Wasn't There",
+      "year": "2001",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt0243133/img",
+      "imdbRating": 7.5,
+      "rt": 0,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "directors": [
+        "Joel Coen",
+        "Ethan Coen"
+      ],
+      "cast": [
+        "Billy Bob Thornton",
+        "Frances McDormand",
+        "Michael Badalucco"
+      ],
+      "writers": [
+        "Joel Coen",
+        "Ethan Coen"
+      ],
+      "overview": "A laconic, chain-smoking barber blackmails his wife's boss and lover for money to invest in dry cleaning, but his plan goes terribly wrong.",
+      "status": "watched",
+      "watchedAt": "13/12/26",
+      "watchedBy": "ss",
+      "watchedEmoji": "👍",
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "12 Ara ~22:00, bitiş 23:26; Görkem'in yolculuğunu beklerken; Coen tarzı sevildi, daha hareket bekledi; tekrar izlenmez; Özlem pek beğenmedi",
+          "watchedBy": "ss",
+          "date": "12/12/26",
+          "kimle": "Özlem",
+          "kaynak": "Sky JANUS 2026-12-12_23-29",
+          "puan": "7/10",
+          "tepki": "👍"
+        }
+      ],
+      "cineselectRating": 167
+    },
+    {
       "id": "tmdb1233575",
       "imdb": "tt30988739",
       "title": "Black Bag",
