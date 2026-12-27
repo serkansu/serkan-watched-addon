@@ -1,6 +1,49 @@
 {
   "movies": [
     {
+      "id": "tmdb1375441",
+      "imdb": "tt34206385",
+      "title": "Primetime",
+      "year": "2026",
+      "type": "movie",
+      "poster": "https://images.metahub.space/poster/small/tt34206385/img",
+      "imdbRating": 7.0,
+      "rt": 0,
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "directors": [
+        "Lance Oppenheim"
+      ],
+      "cast": [
+        "Robert Pattinson",
+        "Merritt Wever",
+        "Skyler Gisondo"
+      ],
+      "writers": [
+        "Ajon Singh",
+        "Luke Dittrich"
+      ],
+      "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history.",
+      "status": "watched",
+      "watchedAt": "13/12/26",
+      "watchedBy": "ss",
+      "watchedEmoji": null,
+      "blacklistedAt": null,
+      "blacklistedBy": null,
+      "comments": [
+        {
+          "text": "13 Aralık 2026 izlendi. İlk 5 dakikası bile Watch Again hak ediyor; sonu daha farklı olabilirdi",
+          "watchedBy": "ss",
+          "date": "13/12/26",
+          "kaynak": "Skyler JANUS 2026-12-13_13-38_chatgpt_SOS_primetime"
+        }
+      ],
+      "cineselectRating": 168
+    },
+    {
       "id": "tmdb10778",
       "imdb": "tt0243133",
       "title": "The Man Who Wasn't There",
